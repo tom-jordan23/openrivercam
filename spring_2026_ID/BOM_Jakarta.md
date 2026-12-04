@@ -195,7 +195,7 @@ PWR-006 (fuse holders), PWR-007/008 (fuses), ENC-004 (cable glands), ENC-008 (ha
 
 **NOTE:** jakarta_order.csv shows a total of $1,863.19 but that formula is stale — it does not reflect items zeroed out during ordering. The actual ordered total from line items is $1,076.88 (updated for 1-camera configuration).
 
-**Budget comparison:** Jakarta $1,077 (shipped) + $256 (local) + Sukabumi $948 (actual) = ~$2,281 total. Well within $3,000 target.
+**Budget comparison:** Jakarta $1,077 (shipped) + $256 (local) + Sukabumi $1,340 (total in `BOM_Sukabumi.md`, which is the authoritative figure) = ~$2,673 total. Within the $3,000 target.
 
 ---
 

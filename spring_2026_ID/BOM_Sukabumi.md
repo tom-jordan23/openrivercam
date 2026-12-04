@@ -312,7 +312,7 @@ collect rainfall continuously, including while the Pi sleeps.
 | **TOTAL (Materials)** | **$1,340.19** |
 
 **Budget Status:** ✅ Within $1,500 target for Sukabumi site
-**Remaining Budget (of $3,000 total):** ~$1,727 for Jakarta site + shared spares
+**Remaining Budget (of $3,000 total):** ~$1,660 for Jakarta site + shared spares (Jakarta BOM total ~$1,333)
 **Note:** Equipment travels with installer under humanitarian exemption — no shipping, customs, or contingency costs.
 
 ---
