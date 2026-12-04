@@ -137,12 +137,16 @@ def how_it_works():
     b.append(poly([(x0 + 24, 226)] + bed[1:-1] + [(x0 + 276, 226)], S1_SOFT))
     b.append(poly(bed + [(x0 + 276, 324), (x0 + 24, 324)], EARTH))
     b.append(line(x0 + 24, 226, x0 + 276, 226, S1, 2.5))
-    for xx, ln in [(x0 + 70, 26), (x0 + 110, 40), (x0 + 150, 50),
-                   (x0 + 190, 40), (x0 + 230, 26)]:
-        b.append(arrow(xx - ln / 2, 208, xx + ln / 2, 208, S2, 3.5, 10))
-    b.append(text(x0 + 150, 190, "surface speed", 13, S2, "middle", "bold"))
+    # flow comes toward the viewer: circle with a dot, larger where faster
+    for xx, r in [(x0 + 70, 7), (x0 + 110, 10), (x0 + 150, 13),
+                  (x0 + 190, 10), (x0 + 230, 7)]:
+        b.append(f'<circle cx="{xx}" cy="206" r="{r}" fill="none" '
+                 f'stroke="{S2}" stroke-width="3"/>'
+                 f'<circle cx="{xx}" cy="206" r="{r * 0.4:.1f}" fill="{S2}"/>')
+    b.append(text(x0 + 150, 176, "surface speed: flowing toward you",
+                  13, S2, "middle", "bold"))
     b.append(text(x0 + 150, 252, "water", 13, S1, "middle"))
-    b.append(text(x0 + 150, 150, "cross-section: view along the river",
+    b.append(text(x0 + 150, 146, "cross-section: looking up the river",
                   13, MUTED, "middle"))
 
     # result bar
