@@ -9,6 +9,8 @@ with Witty Pi 5 HAT+ power management.
 
 ## Station Status (as of 2026-09-03)
 
+> The table below was last updated on 2026-09-03. For the current summary, see the [main README](../README.md#status).
+
 | Site | Power | Camera | Compute Stack | Status |
 |------|-------|--------|---------------|--------|
 | **Sukabumi** | Solar (200W panel / 50Ah battery) | ANNKE C1200 PoE, power-cycled | Pi 5 + Witty Pi 5 + G469 | **Deployed.** Two RTK surveys reproduced the same ~99 cm H / 139 cm V check-point noise (vs the 3 cm gate). **Resolved: running on the IPB (Bogor University) total-station survey** — camera config `Fit 6`, applied 2026-06-11, built from IPB data only, 0.037 m RMSE against a 5 cm target, `z_0 = h_ref = 615.0 m`. The April RTK auto-fit salvage (4.61 cm on a 6-GCP subset, `z_0 = 617.065`) is obsolete and must not be mixed in — the IPB low-water surface is ~2 m lower. See `survey_data/ipb_survey_1/handoff_station/`. |
