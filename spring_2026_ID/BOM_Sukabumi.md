@@ -68,7 +68,7 @@
 | **RPi5-8GB** | Raspberry Pi 5, 8GB RAM | 1 | $80.00 | $80.00 | Adafruit, CanaKit | MSRP, verify availability |
 | **WittyPi5** | Witty Pi 5 HAT+ (power mgmt, RTC, I2C-only) | 1 | $46.00 | $46.00 | UUGear | Per `internal/BOM_PLANNING_GUIDE.md` research |
 | **CR2032** | CR2032 Coin Cell Battery for Witty Pi 5 RTC | 1 | $3.00 | $3.00 | Amazon | Replaces Pi 5 ML-2020 (connector failed on both boards) |
-| **EZCONNECT** | Adafruit Pi-EzConnect (ID 2711, GPIO terminal block) | 1 | $19.95 | $19.95 | Adafruit | Stacks on Witty Pi 5 HAT+ |
+| **G469** | Geekworm G469 GPIO terminal block HAT | 1 | $19.95 | $19.95 | [Amazon](https://www.amazon.com/Geekworm-G469-Terminal-Breakout-Raspberry/dp/B0DMNJ17PD) | Stacks on Witty Pi 5 HAT+. Planned as the Adafruit Pi-EzConnect at $19.95; the G469 was fitted and is listed at $9.90 in BOM_Jakarta.md. The price and total here are not adjusted. |
 | ~~**USB-DRIVE**~~ | ~~Samsung FIT Plus 256GB USB 3.1 flash drive (MUF-256AB)~~ | ~~1~~ | ~~$25.00~~ | ~~$0.00~~ | | **REMOVED** — UAS boot storm (see known_issues.md #1). Captures on SD card rootfs (~43GB free) |
 | **MODEM** | Quectel EG25-G LTE Cat 4 module | 1 | $35.00 | $35.00 | AliExpress, Mouser | Verify Indonesian bands |
 | **MODEM-USB** | EXVIST Mini PCIe-USB adapter (P2U52V02USB) for EG25-G | 1 | $15.00 | $15.00 | AliExpress | USB interface for modem |
@@ -86,7 +86,7 @@
 - Quectel EG25-G confirmed compatible with Telkomsel (B1/B3/B5/B8/B40)
 - ~~Samsung FIT Plus 256GB~~ — removed from build due to UAS driver boot storm (228 USB disconnects in 12 min). See `build_notes/sukabumi/known_issues.md` for details. SD card rootfs provides ~43GB, sufficient for weeks of video buffer at 5s/15min capture rate. USB 3.0 port available if a compatible drive is added later (requires `cmdline.txt` quirk or non-UAS drive)
 - Witty Pi 5 HAT+ provides scheduling, RTC, and low-power sleep
-- Pi-EzConnect enables future sensor expansion via screw terminals
+- The G469 enables future sensor expansion via screw terminals
 - Proxicast ANT-122-S02 replaces basic stick antennas + bulkhead connectors; IP67 sealed screw-mount puck eliminates connector corrosion failure point; same model used at Jakarta site (see `research/lte_antenna_weatherproof_research.md`)
 
 ---
@@ -124,7 +124,7 @@
 | | | | **Subtotal** | **$18.40** | | |
 
 **Notes:**
-- WS2812B status LED driven from GPIO 18 (PWM0) via Pi-EzConnect screw terminals; powered from 5V Pi rail
+- WS2812B status LED driven from GPIO 18 (PWM0) via the G469 screw terminals; powered from 5V Pi rail
 - Color meanings config-driven via `/etc/orc/led-status.yaml`; see `docs/LED_STATUS_SPEC.md` for full state table
 - Button: Short press = show status, Long press (3s) = enter maintenance mode
 - Maintenance mode: prevents auto-shutdown, starts WiFi hotspot, enables SSH
@@ -146,7 +146,7 @@
 **Notes:**
 - **Primary protection:** Sealed IP67 inner enclosure (see Section 6)
 - **Secondary protection:** Conformal coating on PCBs (belt-and-suspenders approach)
-- Apply conformal coating to: Raspberry Pi 5, Witty Pi 5 HAT+, Pi-EzConnect
+- Apply conformal coating to: Raspberry Pi 5, Witty Pi 5 HAT+, Geekworm G469
 - MASK: All connectors (USB, HDMI, GPIO pins, SD card slot), heat sink contact areas
 - Apply in low-humidity environment (ideally <60% RH), allow 24hr cure before assembly
 - Gore vent on inner box (Section 6) provides pressure equalization
@@ -215,7 +215,7 @@
 **Notes:**
 - **Solid-state optical sensor** — no tipping bucket, no moving parts, no clogging from tropical debris
 - Self-cleaning round lens surface discourages debris collection
-- **Dual output:** RS232 TTL at 3.3V (connects directly to Pi UART via EzConnect terminals) + open-collector pulse output emulating tipping bucket
+- **Dual output:** RS232 TTL at 3.3V (connects directly to Pi UART via G469 terminals) + open-collector pulse output emulating tipping bucket
 - Serial interface provides real-time rainfall rate, accumulated total, and configurable resolution (0.2mm or 0.02mm)
 - DIP switches for configuration (units, resolution, operating mode); also configurable via serial commands
 - Very low power: ~110µA idle (dry), under 2mA active (raining); well-suited to solar applications
@@ -406,7 +406,7 @@ All other components (ANNKE cameras, Cat6 cable, enclosures, etc.) available fro
 
 - Raspberry Pi 5 (may not be available in Indonesia)
 - Witty Pi 5 HAT+ (specialty item)
-- Adafruit Pi-EzConnect (specialty item)
+- Geekworm G469 GPIO terminal HAT (specialty item)
 - ANNKE C1200 PoE camera (quality/warranty)
 - Planet IPOE-260-12V PoE injector (specialty item)
 - Conformal coating (specific product required)
@@ -431,7 +431,7 @@ Equipment travels with installer under humanitarian exemption. No shipping or cu
 
 ### Pre-Deployment Preparation (US - Low Humidity Environment)
 
-1. **Apply conformal coating** to all PCBs (Pi 5, Witty Pi 5, Pi-EzConnect)
+1. **Apply conformal coating** to all PCBs (Pi 5, Witty Pi 5, G469)
    - Mask all connectors, GPIO pins, SD card slot
    - Apply thin, even coat of MG 422C silicone
    - Allow 24hr cure in <60% RH environment
@@ -480,8 +480,8 @@ Equipment travels with installer under humanitarian exemption. No shipping or cu
    - ~~Samsung FIT Plus~~ removed from build (UAS issue)
    - Proxicast ANT-122-S02 cables to modem SMA ports (main + diversity)
    - Cat6 from PoE injector to camera (via cable gland)
-   - Rain gauge serial TX/RX + 12V power to Pi-EzConnect UART terminals (via cable gland)
-   - WS2812B and pushbutton wired to GPIO via Pi-EzConnect terminals
+   - Rain gauge serial TX/RX + 12V power to G469 UART terminals (via cable gland)
+   - WS2812B and pushbutton wired to GPIO via G469 terminals
 
 5. **Mount camera** on pole
    - Use stainless U-bolt clamps and pole mount bracket
