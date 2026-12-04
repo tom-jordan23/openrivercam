@@ -56,15 +56,14 @@
 │   │  │ Witty Pi 5  │◄── RTC: CR2032 coin cell (0x51)    │               │ │
 │   │  │ HAT+        │    Power scheduling via wp5 daemon │               │ │
 │   │  ├─────────────┤                                    │               │ │
-│   │  │   Pi 5      │◄── USB: Flash Drive, Modem         │               │ │
+│   │  │   Pi 5      │◄── USB: Modem                      │               │ │
 │   │  │   8GB       │    ETH: PoE Switch uplink          │               │ │
 │   │  │             │    J2:  External power button      │               │ │
 │   │  └─────────────┘                                    │               │ │
 │   └─────────────────────────────────────────────────────┘               │ │
 │                                                                            │
 │   USB CONNECTIONS:                                                         │
-│   ├── USB 3.0 (blue) ──► SanDisk 256GB USB Flash Drive                   │
-│   └── USB 2.0 ──► Quectel Modem (EXVIST mPCIe-USB)                       │
+│   └── USB ──► Quectel Modem (EXVIST mPCIe-USB)                           │
 │                                                                            │
 │   GPIO TO RELAY (Electronics-Salon 4ch SPDT, only CH1 used):             │
 │   └── GPIO 24 ──► IN1 (PoE Switch power)                                 │
@@ -478,8 +477,11 @@ TB1 - MAIN POWER
 
 **PRINT THIS DOCUMENT - LAMINATE FOR FIELD USE**
 
-**Document Version:** 3.4
-**Last Updated:** April 1, 2026
+**Document Version:** 3.5
+**Last Updated:** December 4, 2026
+**Changes from v3.4:**
+- Removed the USB flash drive from the diagrams. It was removed from the build because of a boot fault (`build_notes/sukabumi/known_issues.md`, issue 1); captures are stored on the SD card.
+
 **Changes from v3.3:**
 - Replaced 3x 12V relay-driven panel-mount LEDs (R/Y/G on GPIO 17/27/22 via relay CH2-4) with single WS2812B NeoPixel RGB LED on GPIO 18 (5V, no relay needed)
 - Relay channels CH2-CH4 now available for future use; only CH1 (PoE switch) remains active
