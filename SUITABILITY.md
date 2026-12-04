@@ -28,15 +28,17 @@ Where an item has more than one cause, it appears once per cause.
 ## What we built, and what we have shown
 
 **Built.** A station with a sealed PoE camera, a Raspberry Pi 5 running ORC-OS,
-a power-management board, and a cellular modem, sending video and
-measurements to a LiveORC server. The Sukabumi station is solar powered and
-wakes every 30 minutes. Materials cost about USD 1,340 for the Sukabumi
-enclosure and electronics ([bill of materials](spring_2026_ID/BOM_Sukabumi.md)).
-This excludes the solar panel, charge controller and battery, which were already
-installed at the site. The mains-powered Jakarta station is about USD 1,333,
-including a new pole, grounding and a UPS
-([bill of materials](spring_2026_ID/BOM_Jakarta.md)). Both are bill-of-materials
-totals, not audited spend.
+a power-management board and a cellular modem. It sends video and measurements
+to a LiveORC server. For each recorded clip, ORC produces an image like the one
+at the top of the [README](README.md), with the surface velocity, the water
+level and the discharge drawn on the camera frame. The Sukabumi station is
+solar powered and wakes every 30 minutes. Materials cost about USD 1,340 for
+the Sukabumi enclosure and electronics
+([bill of materials](spring_2026_ID/BOM_Sukabumi.md)). This excludes the solar
+panel, charge controller and battery, which were already installed at the site.
+The mains-powered Jakarta station is about USD 1,333, including a new pole,
+grounding and a UPS ([bill of materials](spring_2026_ID/BOM_Jakarta.md)). Both
+are bill-of-materials totals, not audited spend.
 
 **Shown.**
 - The station can be built from commodity parts by non-specialist staff, and

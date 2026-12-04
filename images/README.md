@@ -12,6 +12,8 @@ Files are resized for the web and carry no embedded metadata.
 
 | File | Shows |
 |---|---|
+| [`orc-output-day.jpg`](orc-output-day.jpg) | Station output for one clip at Sukabumi, 14 July 2026: ORC draws the surveyed cross-section, surface velocity vectors, water level and discharge on a frame from the station camera. The values have not been checked against an independent measurement. |
+| [`social-preview.jpg`](social-preview.jpg) | A crop of the same image at 1280 by 640 pixels, for use as the repository's social preview |
 | [`station-on-pole.jpg`](station-on-pole.jpg) | A station on its pole: solar panel above, two enclosures, and a camera on a side arm |
 | [`mounting-on-pole.jpg`](mounting-on-pole.jpg) | Mounting an enclosure on a pole from a ladder |
 | [`reach-staff-gauge-and-targets.jpg`](reach-staff-gauge-and-targets.jpg) | The monitored reach: a painted staff gauge on the wall and checkerboard control targets along the channel |

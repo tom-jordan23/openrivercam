@@ -4,11 +4,14 @@ Camera-based river monitoring stations built for **Palang Merah Indonesia
 (PMI)** and the **American Red Cross**, deployed in Indonesia in 2026.
 
 <p>
-  <img src="images/station-on-pole.jpg" alt="A river monitoring station on a pole: a solar panel above two enclosures and a camera on a side arm" height="360">
-  <img src="images/reach-staff-gauge-and-targets.jpg" alt="The monitored reach: a painted staff gauge on the channel wall and checkerboard control targets along the channel" height="360">
+  <img src="images/orc-output-day.jpg" alt="Output of the station for one clip: a frame from the station camera with the surveyed cross-section, surface velocity vectors, water level and discharge drawn over it" width="100%">
 </p>
 
-*Photos: AmCross / PMI OpenRiverCam Team.*
+*What the station produces. For each recorded clip, ORC draws the surveyed
+cross-section, the surface velocity vectors, the water level and the discharge on
+a frame from the station camera. This clip is from Sukabumi, 14 July 2026. The
+values are station output and have not been checked against an independent
+measurement. Image: AmCross / PMI OpenRiverCam Team; overlay drawn by ORC.*
 
 This repository is the engineering record of that work: hardware designs, bills
 of materials, wiring and assembly guides, survey procedures, operator
@@ -19,6 +22,13 @@ record that others can use as a starting point.
 Partners: **PMI** (Palang Merah Indonesia, the Indonesian Red Cross), **IPB**
 (Bogor Agricultural University) and **BHLK** (a hydrology partner institution).
 Abbreviations and technical terms are explained in the [glossary](GLOSSARY.md).
+
+<p>
+  <img src="images/station-on-pole.jpg" alt="A river monitoring station on a pole: a solar panel above two enclosures and a camera on a side arm" height="360">
+  <img src="images/reach-staff-gauge-and-targets.jpg" alt="The monitored reach: a painted staff gauge on the channel wall and checkerboard control targets along the channel" height="360">
+</p>
+
+*Photos: AmCross / PMI OpenRiverCam Team.*
 
 **This is not the OpenRiverCam software.** The measurement software is
 [ORC](https://github.com/localdevices/ORC) and its Raspberry Pi operating system
