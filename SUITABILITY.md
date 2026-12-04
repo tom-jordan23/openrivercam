@@ -16,6 +16,10 @@ per second. The results are sent over the mobile network to a server, which is a
 computer on the internet that stores the results and shows them on a website.
 The picture at the top of the [README](README.md) is an example.
 
+<p>
+  <img src="spring_2026_ID/docs/figures/explainer_how_it_works.svg" alt="Three steps: a camera on a pole records a short video of the river surface; software follows patterns on the surface to find how fast it moves; surface speed and the shape of the channel give the discharge, which is sent to a server and website" width="100%">
+</p>
+
 A station measures. It does not send an alert by itself. Alerts, alert levels and
 response plans are separate work.
 
@@ -47,6 +51,10 @@ response plans are separate work.
   station like this adds a flow measurement and a picture of the river.
 
 ## What you will need
+
+<p>
+  <img src="spring_2026_ID/docs/figures/explainer_what_you_need.svg" alt="What you need: people (a site team, a technical partner and a data checker), money (about USD 1,300 to 1,350 for materials, USD 300 to 950 for a contracted survey, running costs not yet itemized) and time (a few months from installation to calibrated measurements)" width="100%">
+</p>
 
 **People.**
 - Someone to install and look after the station. In our pilot, staff and

@@ -23,6 +23,10 @@ A survey for one station produces four things:
 | **Water level reference** | The height of the water surface on the day of the survey, tied to the same heights as the markers | Knowing the water level at any later time |
 | **Check points** | Surveyed points that are measured like the markers but kept out of the calibration | Testing how accurate the survey is |
 
+<p>
+  <img src="../spring_2026_ID/docs/figures/explainer_survey_products.svg" alt="A river reach seen from above, with a camera on one bank, ground control markers and check points on both banks, a cross-section line across the river and a water level reference" width="100%">
+</p>
+
 All four must be in the same coordinate system, and they must be accurate to a few
 centimeters. At our site the river was about 3 m wide and up to about 60 cm deep
 when we surveyed it, so an error of tens of centimeters is large compared with the
@@ -49,6 +53,10 @@ river itself.
    the camera from their data alone. This calibration was applied on 11 June 2026
    and the station still runs on it. Its fit error (RMSE) is 3.7 cm, against our
    target of 5 cm.
+
+<p>
+  <img src="../spring_2026_ID/docs/figures/explainer_survey_story.svg" alt="Timeline: two GNSS surveys in April disagreed by about 99 cm and 139 cm against a target of 3 and 4 cm; an interim calibration from six markers had a fit error of 4.6 cm; the IPB total station survey, applied 11 June, gave a fit error of 3.7 cm" width="100%">
+</p>
 
 The fit error describes how well the camera model matches the surveyed markers.
 It is not the accuracy of the discharge, which has not been checked against an

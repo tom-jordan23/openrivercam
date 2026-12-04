@@ -86,6 +86,13 @@ use them.
   database must share one filesystem. A server upgrade obliges the stations to
   follow, which a duty-cycled remote station cannot do on demand (R15).
 
+<p>
+  <img src="spring_2026_ID/docs/figures/fig2_optical.svg" alt="Charts of 200 captures at Sukabumi, 8 to 14 July 2026. Every rejected water-level reading was taken between 06:00 and 19:00; none was rejected at night. Rejected readings fall well below the acceptance threshold" width="720">
+</p>
+
+*Optical water-level detection on 200 captures at Sukabumi, 8 to 14 July 2026.
+Half were accepted and half were rejected. All rejections were in daylight.*
+
 ### Method
 
 - **The result depends on the surveyed geometry.** The camera calibration and

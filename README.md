@@ -16,6 +16,12 @@ In the text at top right, h_a is the water level in meters, v_surf is the surfac
 velocity, the bar over v is the mean velocity, and Q is the discharge. The colored
 arrows show velocity in meters per second, as in the legend at left.*
 
+<p>
+  <img src="spring_2026_ID/docs/figures/explainer_how_it_works.svg" alt="Three steps: a camera on a pole records a short video of the river surface; software follows patterns on the surface to find how fast it moves; surface speed and the shape of the channel give the discharge, which is sent to a server and website" width="100%">
+</p>
+
+*How a station measures river flow.*
+
 This repository is the engineering record of that work: hardware designs, bills
 of materials, wiring and assembly guides, survey procedures, operator
 documentation in English and Bahasa Indonesia, and what we found in the field,
