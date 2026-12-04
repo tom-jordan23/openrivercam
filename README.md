@@ -103,9 +103,12 @@ eleven.
 
 ## Replicating this design
 
-At a meeting with PMI, IPB and BHLK at Sukabumi on 21 August 2026, BHLK offered
-to duplicate one to three units as a pilot. The material below is what that
-would need.
+This section is for a National Society or partner that wants to build a station
+in its own country. Everything here comes from two stations in Indonesia. We have
+not built or tested one anywhere else, so check each item against your own
+suppliers, power, mobile network and site permissions. The costs below mix parts
+ordered from abroad with parts bought locally in Indonesia, and your prices and
+availability will differ. The build guides are in English and Indonesian.
 
 **Read the recommendations before the build guides.**
 [`RECOMMENDATIONS.md`](spring_2026_ID/docs/RECOMMENDATIONS.md) is the working
@@ -113,8 +116,7 @@ list of **R1 to R37**: what we would keep, what we would change, and why.
 Several are substantial: an independent water-level reference rather than
 optical detection alone (R1), mains power as the default rather than solar
 (R11), and compute hardware with storage, power and timekeeping integrated
-rather than assembled from separate boards (R37). A report presenting these for
-IPB and BHLK is in preparation.
+rather than assembled from separate boards (R37). 
 
 | Material | Path |
 |---|---|

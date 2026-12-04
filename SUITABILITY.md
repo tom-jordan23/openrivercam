@@ -56,8 +56,7 @@ response plans are separate work.
   river channel. The software uses these to learn the real size and position of
   what the camera sees. This step is called calibration. In our pilot, the
   partner was IPB (Institut Pertanian Bogor, a university).
-- Someone to look at the data and check it. In our pilot, BHLK (a partner
-  institution with data and standards expertise) offered to help.
+- Someone to look at the data and check it, for example a university or a national hydrology agency.
 
 We have not measured how many staff hours installation and upkeep need.
 
