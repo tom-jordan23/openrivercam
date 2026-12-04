@@ -10,9 +10,9 @@ At Sukabumi, the station wakes every 30 minutes, starts the camera, records, pro
 
 **Primary sources:**
 
-- [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md), “What we did.”
+- `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md` (not in the public repository), “What we did.”
 - [`spring_2026_ID/README.md`](../../spring_2026_ID/README.md), “Key Architecture.”
-- [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md), §§A1 and A7.
+- `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md` (not in the public repository), §§A1 and A7.
 
 ## 2. What is observed versus inferred
 
@@ -70,7 +70,7 @@ Sukabumi's urban canal presented buildings, sky obstruction/RF conditions, and u
 - Absolute discharge accuracy.
 - Suitability for a warning threshold.
 
-**Source:** [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md), §A3.1.
+**Source:** `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md` (not in the public repository), §A3.1.
 
 ## 5. Architecture and design principles
 

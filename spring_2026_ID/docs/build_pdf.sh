@@ -128,8 +128,6 @@ esac
 
 # ─── Document list (ordered for printing) ────────────────────────
 ALL_DOCS=(
-    REPLICATION_RECOMMENDATIONS.md
-    REPLICATION_RECOMMENDATIONS_APPENDIX.md
     OPERATOR_GUIDE.md
     FIELD_SURVEY_GUIDE.md
     TROUBLESHOOTING.md
@@ -146,14 +144,11 @@ ALL_DOCS=(
 )
 
 # ─── Documents that skip the table of contents ───────────────────
-# A short report does not need one; it costs a page and the section headings
-# are visible in a single scroll.
-NO_TOC=" REPLICATION_RECOMMENDATIONS.md "
+# Add a file name here, with spaces around it, to leave out its contents page.
+NO_TOC=" "
 
 # ─── Per-document audience ───────────────────────────────────────
 declare -A DOC_AUDIENCE=(
-    [REPLICATION_RECOMMENDATIONS.md]="IPB and BHLK leadership"
-    [REPLICATION_RECOMMENDATIONS_APPENDIX.md]="IPB and BHLK — technical staff"
     [OPERATOR_GUIDE.md]="PMI field staff"
     [FIELD_SURVEY_GUIDE.md]="PMI field survey teams"
     [TROUBLESHOOTING.md]="Field technicians, PMI staff"

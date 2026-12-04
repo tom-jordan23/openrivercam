@@ -27,8 +27,8 @@ should be BHLK's decision, not ours.
 
 ## If a file needs replacing
 
-Drop the four files in, named exactly as below. `build_deck.py` and the report
-build pick them up automatically; when a file is missing, that organisation is
+Drop the four files in, named exactly as below. The PDF
+build picks them up automatically; when a file is missing, that organisation is
 carried by name only and the row is still laid out equally for whoever is present.
 
 | File | Organisation |

@@ -15,7 +15,7 @@
 
 - [`README.md`](../../README.md), introduction, repository layout, partners, and related projects.
 - [`spring_2026_ID/README.md`](../../spring_2026_ID/README.md), “Key Architecture,” documentation inventory, and design principles.
-- [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md), “What we did.”
+- `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md` (not in the public repository), “What we did.”
 
 ## 2. Station chronology and status
 
@@ -39,7 +39,7 @@
 
 - [`README.md`](../../README.md), “Status.”
 - [`spring_2026_ID/README.md`](../../spring_2026_ID/README.md), “Station Status.”
-- [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md), §A3.1.
+- `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS_APPENDIX.md` (not in the public repository), §A3.1.
 
 ### Jakarta — April 2026 build
 
@@ -53,7 +53,7 @@
 
 - [`internal/ISSUE_LOG.md`](../../internal/ISSUE_LOG.md), ISS-FIELD-001.
 - [`spring_2026_ID/LESSONS_LEARNED.md`](../../spring_2026_ID/LESSONS_LEARNED.md), §6.
-- [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md), “What we did” and “The path forward.”
+- `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md` (not in the public repository), “What we did” and “The path forward.”
 - [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md), TODO-211.
 
 ## 3. Partnership evidence

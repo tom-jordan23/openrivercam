@@ -10,9 +10,6 @@ tested, and planning for a pilot. For which of these each limitation comes from,
 see [SUITABILITY.md](../../SUITABILITY.md). For the evidence behind them, see the
 [findings](../findings/README.md).
 
-<!-- Maintenance: REPLICATION_RECOMMENDATIONS.md and the briefing deck
-(build_deck.py) are generated from this file. Edit content here, not there. -->
-
 ---
 
 ## Acknowledgement
