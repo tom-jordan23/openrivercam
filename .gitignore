@@ -104,3 +104,6 @@ spring_2026_ID/docs/pdf/REPLICATION_RECOMMENDATIONS_APPENDIX.pdf
 spring_2026_ID/docs/pdf/REPLICATION_RECOMMENDATIONS_BRIEFING.pptx
 spring_2026_ID/docs/build_deck.py
 spring_2026_ID/docs/build_index.py
+
+# Unpublished working drafts (kept locally, not part of the public tree)
+whitepaper/

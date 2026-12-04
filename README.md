@@ -183,7 +183,6 @@ survey/                   RTK and total-station procedures, auto-fit pipeline
 You can skip these on a first read. They are working or earlier material:
 
 ```
-whitepaper/               Working drafts of a paper on partnership lessons
 internal/                 Working records: task lists, issue log, plans
 rc-box/                   Earlier hardware platform specification and research
 manual/                   Humanitarian river monitoring manual (earlier material)

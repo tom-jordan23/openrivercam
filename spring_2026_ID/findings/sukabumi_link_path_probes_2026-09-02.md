@@ -59,7 +59,7 @@ the entry's underlying caution stands even though its conclusion does not.
 
 ```
 route to server: 64:ff9b::22cb:e3bb  dev wwan0
-source:          2404:c0:2444:c95d:5a2c:80ff:fe13:9208
+source:          [carrier address]
 ```
 
 `64:ff9b::/96` is the well-known NAT64 prefix (RFC 6052), and the low 32 bits

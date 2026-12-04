@@ -2450,7 +2450,7 @@ B in particular costs metered Telkomsel bytes to re-answer a settled question.**
 
 - [x] **B — NAT64 is NOT the cause. Closed 2026-09-02** (`c4615eb`,
       `findings/sukabumi_upload_outage_2026-09-02.md` §6). `wwan0` carries a
-      native CGNAT IPv4 (`10.127.175.136/28`) alongside a global IPv6, there is
+      native CGNAT IPv4 (`[carrier address]/28`) alongside a global IPv6, there is
       no CLAT interface, and the route to the server goes natively via `wwan0`.
       DNS64 is real but every connection that reported a peer used IPv4. The two
       arms also **inverted between wakes** — forced IPv4 failed 3/3 in wake 1 and

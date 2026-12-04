@@ -202,10 +202,10 @@ could not replace it with a measurement either.
 **B — NAT64 is not the cause, and the 464XLAT concern does not apply.**
 
 ```
-wwan0 v4: 10.127.175.136/28          native, CGNAT
-wwan0 v6: 2404:c0:2429:6bbf:.../64
+wwan0 v4: [carrier address]/28       native, CGNAT
+wwan0 v6: [carrier address]/64
 CLAT interfaces: none
-route to 34.203.227.187: via 10.127.175.129 dev wwan0
+route to 34.203.227.187: via [carrier gateway] dev wwan0
 ```
 
 The station is genuinely dual-stack with a native IPv4 path. DNS64 is real

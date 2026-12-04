@@ -26,7 +26,7 @@ it was before travel.
 - **Upload:** Results sync to [LiveORC server](https://openrivercam.endlessprojects.info/) over LTE
 - **Power management:** Witty Pi 5 controls wake schedule, ORC-OS controls shutdown
 - **Remote access:** Pangolin tunneled HTTPS proxy for each station
-- **Maintenance mode:** GitHub-based kill switch ([orc-pmi-stations](https://github.com/tom-jordan23/orc-pmi-stations))
+- **Maintenance mode:** a flag file read from a GitHub repository, which stops the station from capturing while it is being worked on
 
 ## Documentation
 
