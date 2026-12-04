@@ -1,9 +1,15 @@
 # Indonesia Spring 2026 Deployment - Planning Guide
 
+> **Working record.** This is the January 2026 planning guide for the bills of
+> materials. Some details were superseded during the build and in service: the
+> capture cycle is now 30 minutes, not 15, and the USB flash drive was removed
+> after a boot fault. For current guidance, see the [main README](../README.md)
+> and [`RECOMMENDATIONS.md`](../spring_2026_ID/docs/RECOMMENDATIONS.md).
+
 **Target:** March/April 2026 deployment of two ORC river monitoring stations in Indonesia
 **Sites:** Sukabumi (solar, PoE camera) and Jakarta (AC power, PoE camera)
 **Budget:** $3,000 USD total for both sites (target: less than $3,000)
-**Stakeholder:** tjordan
+**Stakeholder:** project lead
 
 ---
 
@@ -263,7 +269,7 @@ Keep the following at the local PMI office for field service. Covers both Sukabu
 
 ### Phase 1: Requirements Validation
 
-1. ~~**Review SITES.md** - Confirm equipment lists with stakeholders~~ ✓ Complete (stakeholder: tjordan)
+1. ~~**Review SITES.md** - Confirm equipment lists with stakeholders~~ ✓ Complete (stakeholder: project lead)
 2. **Cross-reference research** - Check `/rc-box/research/camera_options_summary.md` for camera decisions
 3. **Verify existing equipment** - Confirm Sukabumi's solar system specs and condition
 4. **Validate capture schedule** - 5s video every 15 min affects power budget and storage sizing

@@ -66,7 +66,7 @@
 | Item | Description | Qty | Unit Price | Ext. Price | Source | Notes |
 |------|-------------|-----|------------|------------|--------|-------|
 | **RPi5-8GB** | Raspberry Pi 5, 8GB RAM | 1 | $80.00 | $80.00 | Adafruit, CanaKit | MSRP, verify availability |
-| **WittyPi5** | Witty Pi 5 HAT+ (power mgmt, RTC, I2C-only) | 1 | $46.00 | $46.00 | UUGear | Per CLAUDE.md research |
+| **WittyPi5** | Witty Pi 5 HAT+ (power mgmt, RTC, I2C-only) | 1 | $46.00 | $46.00 | UUGear | Per `internal/BOM_PLANNING_GUIDE.md` research |
 | **CR2032** | CR2032 Coin Cell Battery for Witty Pi 5 RTC | 1 | $3.00 | $3.00 | Amazon | Replaces Pi 5 ML-2020 (connector failed on both boards) |
 | **EZCONNECT** | Adafruit Pi-EzConnect (ID 2711, GPIO terminal block) | 1 | $19.95 | $19.95 | Adafruit | Stacks on Witty Pi 5 HAT+ |
 | ~~**USB-DRIVE**~~ | ~~Samsung FIT Plus 256GB USB 3.1 flash drive (MUF-256AB)~~ | ~~1~~ | ~~$25.00~~ | ~~$0.00~~ | | **REMOVED** — UAS boot storm (see known_issues.md #1). Captures on SD card rootfs (~43GB free) |
@@ -524,7 +524,7 @@ Equipment travels with installer under humanitarian exemption. No shipping or cu
 
 ### Spare Parts (Keep at PMI Office)
 
-See CLAUDE.md "Tools & Spares Inventory" section for comprehensive list. Key spares for Sukabumi:
+See `internal/BOM_PLANNING_GUIDE.md`, "Tools & Spares Inventory" section for comprehensive list. Key spares for Sukabumi:
 
 - Raspberry Pi 5 (1× shared with Jakarta)
 - Witty Pi 5 HAT+ (1× shared)
@@ -620,7 +620,7 @@ Deployment is successful when:
 
 ## References
 
-- `/spring_2026_ID/CLAUDE.md` - Component research and decisions
+- `/internal/BOM_PLANNING_GUIDE.md` - Component research and decisions
 - Phase 1-5 research documents (internal mounting, GPIO stacking, humidity management, etc.)
 - DESIGN_SPECS.md - Guiding principles and requirements
 - SITES.md - Site profiles and equipment lists

@@ -50,7 +50,7 @@ All others → AVAILABLE for other HATs
 
 ## BOM Update Required
 
-**File:** `/home/tjordan/code/git/openrivercam/spring_2026_ID/CLAUDE.md`
+**File:** `internal/BOM_PLANNING_GUIDE.md`
 
 **Current entry (line 279):**
 ```

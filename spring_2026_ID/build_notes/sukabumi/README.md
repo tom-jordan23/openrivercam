@@ -31,4 +31,4 @@ Example: `20260215_phase02_pi5_coated_top.jpg`
 
 - Parent guide: `../CLAUDE.md`
 - Parts list: `../sukabumi_parts_procured.csv`
-- Main project: `/spring_2026_ID/CLAUDE.md`
+- Main project: `/internal/BOM_PLANNING_GUIDE.md`

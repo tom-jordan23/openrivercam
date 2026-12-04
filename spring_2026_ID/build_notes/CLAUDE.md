@@ -2,7 +2,7 @@
 
 **Context:** Build and test phase for Sukabumi ORC station
 **Prerequisite:** Parts procured (see `sukabumi_parts_procured.csv`)
-**Reference:** Main project planning in `/spring_2026_ID/CLAUDE.md`
+**Reference:** Main project planning in `/internal/BOM_PLANNING_GUIDE.md`
 
 ---
 
