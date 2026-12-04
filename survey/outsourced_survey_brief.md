@@ -51,7 +51,7 @@ All providers below cover Sukabumi regency. Prices are indicative for one site, 
 
 | Firm | Base | Contact | Notes |
 |---|---|---|---|
-| **TechnoGIS Indonesia** | Jakarta (Kebon Jeruk) | [technogis.co.id](https://www.technogis.co.id/contact/) — Phone +62-813-2552-3979; marketing@technogis.co.id | National coverage. GPS geodetic, topographic, UAV. WhatsApp on site number. |
+| **TechnoGIS Indonesia** | Jakarta (Kebon Jeruk) | [technogis.co.id](https://www.technogis.co.id/contact/) — Phone [mobile number removed]; marketing@technogis.co.id | National coverage. GPS geodetic, topographic, UAV. WhatsApp on site number. |
 | **Geo Survey Persada Indonesia (GSPI)** | Jakarta | [geosurveypersada.com](https://geosurveypersada.com/contact-us) | National firm. Terrestrial, LiDAR, drone, hydrographic. Good for multi-site coordination. |
 | **MSDI** | Jakarta | [msdi.co.id](https://www.msdi.co.id/) | Rents Emlid Reach RS2/RS2+ and Trimble. Also provides survey services. Useful backup. |
 | **CV ADHIJASA** | Jakarta / Bandung | [adhijasa.com](https://adhijasa.com/rental-gps-rtk-gnss-geodetik/) | Sukabumi regency in their delivery area. Smaller firm, faster quote turnaround. |
@@ -171,7 +171,7 @@ Send the SOW (Section 4) to the following three firms in parallel. Ask each for 
 | Geoindo Survey Services | +62-22-751-3168 | Via [geoindo.com](http://www.geoindo.com/) |
 | DND Survey | Via [dndsurvey.id](https://dndsurvey.id/) | Site contact form |
 | LAPI GTC | +62-22-250-7463 | Via [lapiganeshatama.co.id](https://www.lapiganeshatama.co.id/) |
-| TechnoGIS Indonesia | +62-813-2552-3979 | marketing@technogis.co.id |
+| TechnoGIS Indonesia | [mobile number removed] | marketing@technogis.co.id |
 | GSPI | Via [geosurveypersada.com](https://geosurveypersada.com/contact-us) | Site contact form |
 | MSDI | Via [msdi.co.id](https://www.msdi.co.id/) | Site contact form |
 | CV ADHIJASA | Via [adhijasa.com](https://adhijasa.com/) | Site contact form |

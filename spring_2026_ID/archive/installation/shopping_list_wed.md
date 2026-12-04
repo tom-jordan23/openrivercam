@@ -8,8 +8,8 @@ Source: `shopping_list_wed.txt`
 
 | Action | Contact |
 |--------|---------|
-| WA **Visindo Global** to confirm outdoor shielded Cat6 305m box stock + ask about figure-8 self-supporting Cat6 | WA: 0813-9849-0522 |
-| WA **RoyalPV** to confirm 100Ah LiFePO4 battery + charger + battery box | WA: 0812-9782-2052 |
+| WA **Visindo Global** to confirm outdoor shielded Cat6 305m box stock + ask about figure-8 self-supporting Cat6 | WA: [mobile number removed] |
+| WA **RoyalPV** to confirm 100Ah LiFePO4 battery + charger + battery box | WA: [mobile number removed] |
 | Confirm nearest **Azko** branch to Gatot Subroto | azko.id/en/store-location |
 | Order **high voltage stickers** on Tokopedia for same-day GoSend | Search: "stiker tegangan tinggi" |
 
@@ -41,11 +41,11 @@ Fixed prices, no bargaining. Opens ~09:00.
 
 **Primary: PT. Visindo Global Teknologi**
 Mangga Dua Square, Lt. 2, Blok B No. 010-012, Jl. Gunung Sahari Raya No. 1
-Tel: 021-62302085 | WA: 0813-9849-0522
+Tel: 021-62302085 | WA: [mobile number removed]
 
 **Backup: PT. Trikomindo Karunia Utama**
 Harco Mangga Dua Plaza, Dasar Blok B No. 115
-Tel: 021-6003622 | WA: 08111-666-066
+Tel: 021-6003622 | WA: [mobile number removed]
 
 **Backup: PT. Teradata (GudangKabel.com)**
 Harco Mas, Dasar No. 51
@@ -61,7 +61,7 @@ Tel: 021-6231-0735
 Park once, walk between buildings. All on Jl. Hayam Wuruk.
 
 **3a. RoyalPV — Harco Glodok Lt. 5, Blok D No. 39** (opens 10:00)
-WA: 0812-9782-2052 | Hours: Mon-Fri 10-17, Sat 10-13
+WA: [mobile number removed] | Hours: Mon-Fri 10-17, Sat 10-13
 
 ~~**Original plan:** 100Ah LiFePO4 battery + charger — **REPLACED** by APC 900VA UPS (already procured).~~
 
@@ -70,7 +70,7 @@ Skip this stop unless you need other solar/battery supplies.
 **3b. JE Indonesia / Sinar Gemilang — Electrical Supply**
 
 PT. JE Indonesia: LTC Glodok GF2, A23 No. 1 | Tel: 021-62311149
-Sinar Gemilang: HWI Glodok Lt. 2, Blok CKS No. 17 | Tel: 021-6280917 | WA: 081293299937
+Sinar Gemilang: HWI Glodok Lt. 2, Blok CKS No. 17 | Tel: 021-6280917 | WA: [mobile number removed]
 
 | Item | Indonesian term | Notes |
 |------|----------------|-------|
@@ -142,14 +142,14 @@ PMI HQ
 
 | Shop | Location | Contact | Hours |
 |------|----------|---------|-------|
-| Visindo Global | Mangga Dua Square Lt. 2, Blok B 010-012 | WA: 0813-9849-0522, Tel: 021-62302085 | — |
-| Trikomindo | Harco Mangga Dua, Dasar Blok B 115 | WA: 08111-666-066, Tel: 021-6003622 | — |
+| Visindo Global | Mangga Dua Square Lt. 2, Blok B 010-012 | WA: [mobile number removed], Tel: 021-62302085 | — |
+| Trikomindo | Harco Mangga Dua, Dasar Blok B 115 | WA: [mobile number removed], Tel: 021-6003622 | — |
 | Teradata / GudangKabel | Harco Mas, Dasar No. 51 | Tel: 021-6231-0735 | — |
-| RoyalPV | Harco Glodok Lt. 5, Blok D 39 | WA: 0812-9782-2052 | Mon-Fri 10-17, Sat 10-13 |
+| RoyalPV | Harco Glodok Lt. 5, Blok D 39 | WA: [mobile number removed] | Mon-Fri 10-17, Sat 10-13 |
 | Panel Surya Jakarta | LTC Glodok Lt. 1, Blok A1 20 | — | — |
 | Sinar Berkat Surya | LTC Glodok Lt. UG, Blok A26 3 | Tel: 021-62203961 | — |
 | JE Indonesia | LTC Glodok GF2, A23 1 | Tel: 021-62311149 | Mon-Fri 09-17, Sat 09-15 |
-| Sinar Gemilang | HWI Glodok Lt. 2, Blok CKS 17 | Tel: 021-6280917, WA: 081293299937 | — |
+| Sinar Gemilang | HWI Glodok Lt. 2, Blok CKS 17 | Tel: 021-6280917, WA: [mobile number removed] | — |
 | Azko store locator | — | azko.id/en/store-location | — |
 
 ---
