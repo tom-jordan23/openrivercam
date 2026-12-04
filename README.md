@@ -11,7 +11,10 @@ Camera-based river monitoring stations built for **Palang Merah Indonesia
 cross-section, the surface velocity vectors, the water level and the discharge on
 a frame from the station camera. This clip is from Sukabumi, 14 July 2026. The
 values are station output and have not been checked against an independent
-measurement. Image: AmCross / PMI OpenRiverCam Team; overlay drawn by ORC.*
+measurement. Image: AmCross / PMI OpenRiverCam Team; overlay drawn by ORC.
+In the text at top right, h_a is the water level in meters, v_surf is the surface
+velocity, the bar over v is the mean velocity, and Q is the discharge. The colored
+arrows show velocity in meters per second, as in the legend at left.*
 
 This repository is the engineering record of that work: hardware designs, bills
 of materials, wiring and assembly guides, survey procedures, operator
@@ -63,7 +66,7 @@ Unfamiliar terms are in the [glossary](GLOSSARY.md).
 
 | Site | State |
 |------|-------|
-| **Sukabumi** | **Deployed and operating.** Solar powered, waking every 30 minutes. Calibrated from an **IPB total-station survey**, applied 2026-06-11, with a camera-fit error (RMSE) of **0.037 m** against the project's 5 cm target. The station sends sensor data and video to a LiveORC server, the ORC data server. Availability and video upload are still being improved. The station will continue to operate after the grant period. |
+| **Sukabumi** | **Deployed and operating.** Solar powered, waking every 30 minutes. Calibrated from a total-station survey by **IPB**, applied 2026-06-11. The camera-fit error (RMSE) is **0.037 m**, against the project's target of 5 cm. The station sends sensor data and video to a LiveORC server, the ORC data server. Availability and video upload are still being improved. The station will continue to operate after the grant period. |
 | **Jakarta** | **Built, not deployed.** Permission for the intended site was not obtained during the trip. The station is complete and software-ready and is held at Wisma PMI in Jakarta. It is offered as a **study and test unit** for IPB or BHLK, not for operational service, because it carries the design we now recommend changing. |
 
 The RMSE describes the camera calibration. It is not the accuracy of a
@@ -115,11 +118,11 @@ IPB and BHLK is in preparation.
 
 | Material | Path |
 |---|---|
-| Bills of materials, costed. About USD 1,340 for the Sukabumi enclosure and electronics, which excludes the solar panel, charge controller and battery already installed at the site. About USD 1,333 for the Jakarta mains-powered station, which includes a new pole, grounding and a UPS. Both are bill-of-materials totals, not audited spend. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
+| Bills of materials, costed. About USD 1,340 for the Sukabumi enclosure and electronics, which excludes the solar panel, charge controller and battery already installed at the site. About USD 1,333 for the Jakarta mains-powered station (USD 1,077 ordered abroad plus about USD 256 bought locally), which includes a new pole, grounding and a UPS. A spares kit for the PMI office is about USD 1,477 ([`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md)). These are bill-of-materials totals, not audited spend. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
 | Assembly guides: full build and commissioning, English and Indonesian | [`ASSEMBLY_SUKABUMI.md`](spring_2026_ID/docs/ASSEMBLY_SUKABUMI.md) · [`ASSEMBLY_JAKARTA.md`](spring_2026_ID/docs/ASSEMBLY_JAKARTA.md) |
 | Wiring: power distribution, GPIO, relay | [`WIRING_SUKABUMI.md`](spring_2026_ID/docs/WIRING_SUKABUMI.md) · [`WIRING_JAKARTA.md`](spring_2026_ID/docs/WIRING_JAKARTA.md) · [`diagrams/`](spring_2026_ID/diagrams/) |
 | Survey procedures | [`survey/`](survey/) · [`Sukabumi_survey_salvage_methodology.md`](survey/Sukabumi_survey_salvage_methodology.md) |
-| Component research: 37 documents on cameras, power, enclosures, humidity, cellular | [`spring_2026_ID/research/`](spring_2026_ID/research/) · [`rc-box/research/`](rc-box/research/) |
+| Component research: 37 documents on cameras, power, enclosures, humidity, cellular | [`spring_2026_ID/research/`](spring_2026_ID/research/) · [`rc-box/research/`](rc-box/research/) (research for the earlier platform) |
 
 **Design constraints**, held throughout and recommended for retention: commodity
 multi-source parts only; no soldering or custom PCBs; assembly by non-specialist

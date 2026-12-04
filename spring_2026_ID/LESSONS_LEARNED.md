@@ -2,8 +2,7 @@
 
 Observations and recommendations for future ORC deployments, written with the
 benefit of hindsight. Each entry says what happened, what it meant, and what we
-would do differently. They describe our planning and design, and they come from a
-research project. Begun during the April 2026 field trip and updated to
+would do differently. They describe our planning and design. Begun during the April 2026 field trip and updated to
 September 2026.
 
 ---

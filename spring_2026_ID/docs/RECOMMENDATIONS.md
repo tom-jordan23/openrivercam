@@ -67,10 +67,9 @@ and we would carry them into any new design.
   the processing chain, which is what makes it possible for IPB or BHLK to
   change, extend or replace any part of it without asking permission.
 
-## Keep a station you can break
+## Keep a test station
 
-- **R36 — Put a test station on a bench, online, and keep it there.** This is the
-  gap we feel most.
+- **R36 — Put a test station on a bench, online, and keep it there.** This is the largest gap we found.
 
   Everything we know about the failures at Sukabumi was learned from a solar
   station, on a river, on a 30-minute cycle, reachable for tens of seconds at a

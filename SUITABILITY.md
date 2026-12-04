@@ -7,7 +7,7 @@ experience can tell them.
 **Scope.** It describes only what we saw at two stations in Indonesia in 2026,
 one deployed and one built and held for testing. It is not a general
 assessment of the OpenRiverCam software or of the measurement method. This was
-a research project. We cover the technology only. Questions of hydrology, law, privacy and
+a research project. We cover the technology only. Terms and abbreviations are in the [glossary](GLOSSARY.md). Questions of hydrology, law, privacy and
 humanitarian decision-making belong to you and your partners.
 
 **Reading the labels.** Every limitation below carries one label, so that a
@@ -76,11 +76,10 @@ For each question, what we saw and where to read more.
 
 ### Our station
 
-- **Shutdown and startup are controlled by two different systems.** ORC-OS
-  decides when to shut down, and the power board decides when to start. When
-  processing did not finish, shutdown did not happen on time. A missed wake
-  could leave the next alarm unset. We recommend one process own the whole
-  cycle (R10, R12).
+- **Two systems control the wake cycle.** ORC-OS decides when to shut down. The
+  power board decides when to start. When processing did not finish, shutdown
+  was late. A missed wake could leave the next alarm unset. We recommend that
+  one process control the whole cycle (R10, R12).
 - **Timekeeping depended on a fragile connector.** The Raspberry Pi 5's
   real-time-clock battery connector broke on both boards, which is why a
   separate power board was reinstated late in the build. An industrial carrier board
@@ -139,7 +138,7 @@ were found only because someone did the work that revealed them.
 - **Confirm site access in writing before building for that site** (R17).
 - **Budget for the survey as skilled work,** with an independent check of a
   different kind that can fail while the team is still on site (R2, R19, R20).
-  We estimate Rp 5 to 15 million per site if the survey is contracted.
+  We estimate Rp 5 to 15 million per site (about USD 300 to 950) if the survey is contracted.
 - **Fund the data plan and configure an alert on its balance.** The station depends
   on the uplink for everything it delivers.
 - **Build health monitoring in from the start.** ORC-OS reports enough for one

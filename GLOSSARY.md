@@ -11,6 +11,9 @@
 | **Cross-section** | The shape of the river channel at the measurement line, from a survey. |
 | **Staff gauge** | A fixed scale on the bank or wall for reading the water level by eye. In Indonesia, *papan duga air*. |
 | **Optical water level** | A water level estimated from the video image instead of from a sensor. |
+| **h_a, v_surf, Q** | Labels on the station output image: the water level, the surface velocity and the discharge. |
+| **BBWS** | Balai Besar Wilayah Sungai, a river basin organization in Indonesia. |
+| **Pangolin** | A tunneled web proxy used to reach the stations remotely. |
 | **GCP** | Ground control point. A surveyed point visible in the camera image. Used to calibrate the camera view to real-world coordinates. |
 | **RTK / GNSS** | Satellite positioning with a correction signal. Used here for site surveys. |
 | **Total station** | A surveying instrument that measures angles and distances to a prism. Used for the second, accepted survey at Sukabumi. |
