@@ -14,6 +14,14 @@ authors under their own terms:
   https://github.com/localdevices/ORC
   https://github.com/localdevices/ORC-OS
 
+Items not covered by the Apache-2.0 license
+-------------------------------------------
+The following are not ours to license and are excluded from it:
+  - The third-party flow-measurement guide redistributed under manual/.
+  - Partner organization logos under spring_2026_ID/docs/logos/.
+  - Photographs in images/, which are credited to AmCross / PMI OpenRiverCam
+    Team. Please ask before reusing them outside this repository.
+
 Product names, trademarks and logos mentioned in this repository belong to
 their owners. Bills of materials and research notes refer to commercial
 products for identification only. Their inclusion does not imply endorsement
