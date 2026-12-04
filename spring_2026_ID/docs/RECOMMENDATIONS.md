@@ -1,33 +1,29 @@
-# Recommended improvements — working list
+# Recommended improvements
 
-**This is the source.** Adjust it here and the report
-(`REPLICATION_RECOMMENDATIONS.md`) and deck (`build_deck.py`) are regenerated to
-match. Do not edit those two for content.
+What we would keep and what we would change, drawn from the Sukabumi and Jakarta
+work. The numbers R1 to R37 identify items; they are not a priority order.
+Related items are grouped under headings.
 
-**Numbers are identities, not an order.** R1–R15 keep the meanings they had;
-R16–R28 are new, from your comments and from a scan of `LESSONS_LEARNED.md`,
-`ISSUE_LOG.md`, `build_notes/` and the BOMs. Say the word and I will renumber
-sequentially and carry it through the appendix cross-references.
+Each item says what we saw, why it matters, and a rough cost where we have one.
+The items concern the station we built, the ORC software at the versions we
+tested, and planning for a pilot. For which of these each limitation comes from,
+see [SUITABILITY.md](../../SUITABILITY.md). For the evidence behind them, see the
+[findings](../findings/README.md).
 
-**Still to decide:** this is now 37 items (R1–R37), which is more than a
-leadership document can carry. My suggestion is that the report presents the groups and the
-strongest two or three in each, with the full list as an appendix table. Tell me
-where to cut.
+<!-- Maintenance: REPLICATION_RECOMMENDATIONS.md and the briefing deck
+(build_deck.py) are generated from this file. Edit content here, not there. -->
 
 ---
 
-## Acknowledgement — for the report, not a recommendation
+## Acknowledgement
 
-Draft, to open the report:
-
-> None of this exists without the people who built and looked after it. PMI
-> volunteers and staff at Sukabumi and Jakarta gave their time to a system that
-> was new to them and did not always work. IPB re-surveyed the site with a total
-> station after our own survey failed twice, and that survey is what the station
-> runs on today. BHLK brought the standards knowledge and the offer of server
-> capacity that make a pilot possible at all. What follows is a list of things we
-> would do differently. Every one of them was learned because someone did the
-> work that made it visible.
+None of this exists without the people who built and looked after it. PMI
+volunteers and staff at Sukabumi and Jakarta worked with a system that was new
+to them. IPB carried out the total-station survey on which the station's
+calibration now rests. BHLK brought standards knowledge and the offer of server
+capacity that make a pilot possible. What follows is a list of things we would do
+differently, and each one was learned because someone did the work that made it
+visible.
 
 ---
 
@@ -86,8 +82,8 @@ and we would carry them into any new design.
   between "the change worked" and "the fault did not happen this week". Several
   of the diagnoses on this list took months for that reason alone.
 
-  The Jakarta station was intended to be that test station and never became one.
-  Its absence has cost more than the site it was built for.
+  The Jakarta station was intended to be that test station and has not yet been put into that role.
+  Without one, each diagnosis took longer than it needed to.
 
   A test station is not a spare. It is a working station, mains-powered and
   always on, sitting where someone can watch it, open it and break it
@@ -136,7 +132,7 @@ and we would carry them into any new design.
   cannot be recovered later: the surveyed bed geometry is an input the processing
   cannot reconstruct.
 
-  What we learned the hard way: two RTK surveys on consecutive days, same
+  What we found: two RTK surveys on consecutive days, same
   equipment and crew, reproduced the same ~99 cm horizontal / ~139 cm vertical
   check-point spread, with same-marker drift up to 89 cm. IPB's total-station
   survey replaced the method and is what the station runs on today, at 3.7 cm
@@ -191,8 +187,7 @@ and we would carry them into any new design.
     a normal cycle from a recovery after a power loss.
   - **The shutdown reason for the previous cycle**, or its absence. An absent
     shutdown is the R10 failure and was invisible for months.
-  - **Disk free, and what was deleted since last cycle.** This was the root cause
-    and nothing reported it.
+  - **Disk free, and what was deleted since last cycle.** This was the cause, and the station did not report it.
   - **Processing errors with the stage that failed**, not just a count.
   - **Upload queue depth** — how many recordings are waiting, and the oldest.
   - **Voltage and current at wake, mid-cycle and at shutdown**, which is what
@@ -201,8 +196,7 @@ and we would carry them into any new design.
   *Cost: small.*
 
 - **R6 — Record voltage and current together.** The station logs temperature,
-  rainfall and humidity, and nothing electrical, so "the battery is the suspect"
-  stayed unfalsifiable for months. Voltage on its own cannot separate a failing
+  rainfall and humidity, and nothing electrical, so whether the battery was at fault could not be tested for months. Voltage on its own cannot separate a failing
   battery from a heavy load. The Witty Pi already reports voltage and current
   over the I2C link the sensor software uses. *Cost: a current-sensing module and
   its logging.*
@@ -240,8 +234,7 @@ and we would carry them into any new design.
     never fires. Processing failed on 43% of videos because the disk stayed full
     at its deletion threshold. The station then ran to the scheduling board's
     25-minute backstop instead of stopping after about two minutes — roughly
-    twelve times the energy for that cycle. Repeated across a night, that
-    flattened the battery. This was the root cause found in August.
+    twelve times the energy for that cycle. Repeated across a night, that drained the battery. This was the cause identified in August.
   - **The station does not start again.** A missed wake leaves the next-startup
     alarm in the past and nothing sets a new one, so one missed cycle becomes
     days.
@@ -279,8 +272,7 @@ and we would carry them into any new design.
   missing measurement. *Cost: software only.*
 
 - **R15 — Monitor the server as well as the station.** Video stopped arriving for
-  twelve days while the station was healthy and logging throughout, and nobody
-  noticed. Two server constraints found in practice also belong in the design:
+  twelve days while the station was healthy and logging throughout, and no server-side check showed it. Two server constraints found in practice also belong in the design:
   the video store and the database must share one filesystem, and server and
   station software versions are tied together, so a server upgrade obliges the
   stations to follow — which a duty-cycled remote station cannot do on demand.
@@ -369,8 +361,7 @@ and we would carry them into any new design.
   - **The SD card as the only volume.** With the USB drive gone, the operating
     system and all captured video ran from the SD card. That is what made the
     disk small enough to hit its deletion threshold, which caused the processing
-    failures, which prevented shutdown, which flattened the battery. A cheap part
-    removed early became the root cause of the outages months later.
+    failures, which prevented shutdown, which drained the battery. A low-cost part removed early contributed to outages months later.
 
   For the next build: **use NVMe storage**, and **record to the camera's own card
   and fetch the file**, rather than streaming over RTSP.
@@ -430,26 +421,7 @@ and we would carry them into any new design.
 ## Divide responsibilities
 
 - **R29 — Write the division of responsibility into the agreement.** Technology
-  development and field operations are different disciplines. Where the boundary
-  is informal, field problems arrive in research inboxes and wait. BHLK on data
+  development and field operations are different disciplines. Where the boundary is informal, a field problem can reach the research team without a clear route to the people who can act on it. BHLK on data
   processing and standards; IPB on design, calibration methodology and training;
   PMI on installation, maintenance and response. Written down, it survives staff
   changes on any side.
-
----
-
-## Notes for you
-
-- **28 items is too many for the report body.** Suggest: groups plus the two or
-  three strongest in each, full list as an appendix table.
-- **R10, R12 and R25 tell one story** — the SD card filled, processing failed,
-  shutdown never fired, the battery flattened. It may be stronger as a single
-  worked example than as three separate items.
-- **R8, R11 and R27 overlap.** All three move the station away from a solar,
-  duty-cycled box at the riverbank.
-- **Not included, tell me if they should be:** a cheaper stage sensor to replace
-  USD 1,000 pressure transducers; a standalone solar rain gauge; the enclosure
-  and humidity work. All are in `LESSONS_LEARNED.md` but read as our own future
-  work rather than advice to IPB and BHLK.
-- **R2's cost is the only real price in the list.** Everything else is effort and
-  is unestimated.

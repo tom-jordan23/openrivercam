@@ -753,8 +753,7 @@ def recommendation_groups():
     """
     import re
     src = HERE / "RECOMMENDATIONS.md"
-    skip = {"Acknowledgement — for the report, not a recommendation",
-            "Notes for you"}
+    skip = {"Acknowledgement"}
     groups, current = [], None
     for line in src.read_text(encoding="utf-8").split("\n"):
         h = re.match(r"^## (.+)$", line)

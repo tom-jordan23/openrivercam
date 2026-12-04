@@ -20,8 +20,7 @@ DST = HERE / "REPLICATION_RECOMMENDATIONS.md"
 BEGIN = "<!-- INDEX:BEGIN -->"
 END = "<!-- INDEX:END -->"
 
-SKIP_GROUPS = {"Acknowledgement — for the report, not a recommendation",
-               "Notes for you"}
+SKIP_GROUPS = {"Acknowledgement"}
 
 
 def collapse(text):
