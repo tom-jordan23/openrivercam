@@ -14,7 +14,7 @@ This repository is the engineering record of that work: hardware designs, bills
 of materials, wiring and assembly guides, survey procedures, operator
 documentation in English and Bahasa Indonesia, and what we found in the field,
 including what did not work. It was a research project, and we offer it as a
-record to build on.
+record that others can use as a starting point.
 
 Partners: **PMI** (Palang Merah Indonesia, the Indonesian Red Cross), **IPB**
 (Bogor Agricultural University) and **BHLK** (a hydrology partner institution).
@@ -26,8 +26,7 @@ Abbreviations and technical terms are explained in the [glossary](GLOSSARY.md).
 [LocalDevices](https://github.com/localdevices). We are grateful to the ORC
 authors, particularly Hessel Winsemius, for an excellent open platform and for
 their support throughout these deployments. What is ours is everything around
-it: the station that carries the camera, and what we learned when it went
-outside.
+it: the station that carries the camera, and what we learned when it was installed outdoors.
 
 ---
 
@@ -77,7 +76,7 @@ eleven.
 | [Optical water level fails through daylight](spring_2026_ID/findings/optical_wl_daytime_glint.md) | Every optical water-level rejection in a 200-capture sample fell between 06:00 and 19:00. None fell at night. A failed level costs the whole discharge measurement, not only the level. |
 | [A duty-cycled station does not clear its sync backlog](spring_2026_ID/findings/orc_os_backlog_sync_starvation.md) | Source-verified against ORC-OS 0.6.0 and reproduced in a local harness. Relevant to upstream. |
 | [LiveORC returns 500 on some video uploads](spring_2026_ID/findings/liveorc_video_500_timeseries_collision_2026-09-03.md) | A one-to-one field collision, not a transport fault. The clips are on the server, and the station records them as failed. Relevant to upstream. |
-| [Anatomy of the upload failures](spring_2026_ID/findings/sukabumi_upload_failures_anatomy_2026-09-03.md) | Nine failures resolve to three distinct faults, not one. |
+| [The upload failures: three distinct faults](spring_2026_ID/findings/sukabumi_upload_failures_anatomy_2026-09-03.md) | Nine failures were three distinct faults, not one. |
 | [Optical water-level test](spring_2026_ID/findings/wl_method_test_2026-09-14/README.md) | A hue-based method passed nearly every clip in a local test. Passing the signal-to-noise gate does not make a level correct. |
 
 ---
@@ -88,7 +87,7 @@ At a meeting with PMI, IPB and BHLK at Sukabumi on 21 August 2026, BHLK offered
 to duplicate one to three units as a pilot. The material below is what that
 would need.
 
-**Start with the recommendations, not the build guides.**
+**Read the recommendations before the build guides.**
 [`RECOMMENDATIONS.md`](spring_2026_ID/docs/RECOMMENDATIONS.md) is the working
 list of **R1 to R37**: what we would keep, what we would change, and why.
 Several are substantial: an independent water-level reference rather than
@@ -144,7 +143,7 @@ GLOSSARY.md               Terms and abbreviations
 LICENSE, NOTICE           Apache-2.0, and what it does not cover
 images/                   Photographs, with credits
 
-spring_2026_ID/           The 2026 deployment: the bulk of the work
+spring_2026_ID/           The 2026 deployment: most of the work
 ├── docs/                 Guides, PDF build pipeline, recommendations
 ├── findings/             Findings from the deployed station
 ├── research/             Component and design research
@@ -211,4 +210,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 | **LocalDevices**, the organization behind both | [github.com/localdevices](https://github.com/localdevices) |
 
 If you are looking for how the ORC software works, start with the documentation
-site above. This repository covers what it took to put it in a river.
+site above. This repository covers what it took to install a station at a river.

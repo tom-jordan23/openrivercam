@@ -40,14 +40,14 @@ that it can be used by the maintainers.
 | [Video sync: what three station grabs found](sukabumi_video_sync_failure_2026-09-01.md) | Link, ORC software | A five-second timeout exists but is not what interrupts uploads. About half the failures are connections reset by the network. |
 | [The sync failures are not server-side](sukabumi_sync_server_side_cleared.md) | Link | Server-side causes checked and excluded, including the request size cap. |
 | [The link is slow and not port-specific](sukabumi_link_path_probes_2026-09-02.md) | Link | Timed handshakes to two ports on one server. The station reaches the server over NAT64. |
-| [Anatomy of the upload failures](sukabumi_upload_failures_anatomy_2026-09-03.md) | Link, ORC software | Nine failures resolve to three distinct faults, not one. Read this one first for the upload topic. |
+| [The upload failures: three distinct faults](sukabumi_upload_failures_anatomy_2026-09-03.md) | Link, ORC software | Nine failures were three distinct faults, not one. Read this one first for the upload topic. |
 | [An upload interruption in September](sukabumi_upload_outage_2026-09-02.md) | Link | Record of one interruption and its recovery. |
 
 ## Station operation
 
 | Document | Label | What it establishes |
 |---|---|---|
-| [Duty cycle across the August interruption](sukabumi_duty_cycle_2026-08-28_outage.md) | Our station, Link | The station's wake cycle reconstructed from 5,714 recorded boots. It separates the behavior of the station from the availability of the uplink. |
+| [Wake cycle during the August interruption](sukabumi_duty_cycle_2026-08-28_outage.md) | Our station, Link | The station's wake cycle reconstructed from 5,714 recorded boots. It separates the behavior of the station from the availability of the uplink. |
 
 Data files and the script that builds the PDF report are in this folder.
 The overall list of recommendations drawn from these findings is in

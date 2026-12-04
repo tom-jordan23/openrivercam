@@ -63,10 +63,10 @@ For each question, what we saw and where to read more.
 |---|---|---|---|
 | Can the camera see the water surface clearly across the section? | At Sukabumi, an urban canal with buildings close on both banks, the view and the sun angle limited the result. | Site | R16 in [recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md) |
 | Does optical water-level detection work in daylight at your site? | At Sukabumi, every rejection in a 200-capture sample fell between 06:00 and 19:00. None fell at night. Sun glint is the candidate cause. | ORC software | [Finding](spring_2026_ID/findings/optical_wl_daytime_glint.md) |
-| Do you have an independent water-level reference? | Our station had none, so a failed optical level meant a lost measurement. | Our station | R1 |
+| Do you have an independent water-level reference? | Our station had none, so a failed optical water level meant a lost measurement. | Our station | R1 |
 | Can you survey the site to the accuracy the calibration needs? | The method needs an accurate survey. At Sukabumi, satellite positioning (RTK) gave a check-point spread of about 1 m on two attempts, and a total-station survey by IPB gave 3.7 cm. The cause of the RTK result was not established. | Method, Site | [Survey salvage notes](survey/Sukabumi_survey_salvage_methodology.md), R2, R19, R20 |
-| Is the site allowed? | The Jakarta station was built for a site whose permission was expected and did not arrive. | Planning | R17 |
-| Do you have mains power? | Solar with a duty cycle works, but it adds a boot cost every wake and several failure modes. | Our station | R11 |
+| Is the site allowed? | The Jakarta station was built for a site whose permission was expected but was not given in time. | Planning | R17 |
+| Do you have mains power? | Solar with a duty cycle works, but it adds startup time at every wake and several ways to fail. | Our station | R11 |
 | Is there cellular coverage, and a data plan you can keep funded? | The link was slow, and about half of the failed video uploads we examined ended in a connection reset. | Link | [Findings](spring_2026_ID/findings/README.md) |
 | Who can climb the pole, survey the site and reach the server? | The build needs no soldering. The survey and the server need skills and capacity that our partners IPB and BHLK provided or offered. | Planning | R2, R29 |
 
@@ -114,7 +114,7 @@ use them.
   ([finding](spring_2026_ID/findings/liveorc_video_500_timeseries_collision_2026-09-03.md)).
 - **Editing the ORC-OS database directly is not durable.** The dashboard can
   write its in-memory copy over the row (R23).
-- **Server and station versions are tied together**, and the video store and
+- **Server and station versions depend on each other**, and the video store and
   database must share one filesystem. A server upgrade obliges the stations to
   follow, which a duty-cycled remote station cannot do on demand (R15).
 
@@ -124,8 +124,7 @@ use them.
   the channel cross-section are inputs that the processing cannot reconstruct
   afterward, so a survey error cannot be corrected later (R2).
 - **The result depends on what the camera can see.** Site geometry, lighting
-  and the position of the measurement line set limits that no later work can
-  undo (R16).
+  and the position of the measurement line set limits that later work cannot change (R16).
 - **We did not compare the method with other methods.** For questions about the
   method itself, see the
   [upstream documentation](https://openrivercam.org/documentation/).
@@ -133,13 +132,13 @@ use them.
 ## What to plan for
 
 These are things that we would put in a plan before building. Several of them
-were learned only because someone did the work that made them visible.
+were found only because someone did the work that revealed them.
 
 - **Confirm site access in writing before building for that site** (R17).
 - **Budget for the survey as skilled work,** with an independent check of a
   different kind that can fail while the team is still on site (R2, R19, R20).
   We estimate Rp 5 to 15 million per site if the survey is contracted.
-- **Fund the data plan and set an alert on its balance.** The station depends
+- **Fund the data plan and configure an alert on its balance.** The station depends
   on the uplink for everything it delivers.
 - **Build health monitoring in from the start.** ORC-OS reports enough for one
   station watched by the people who built it. A fleet needs more (R4, R15).
