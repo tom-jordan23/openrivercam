@@ -51,8 +51,8 @@ four steps.
 | Step | Your question | Read |
 |---|---|---|
 | **1. What is it?** | What does this do, and what did you build? | This page |
-| **2. Would it suit us?** | Is a station like this suitable for our sites, staff and budget? | [**SUITABILITY.md**](SUITABILITY.md), written from our experience only, with each limitation attributed to our station, the ORC software, or the method |
-| **3. What did you learn?** | What went wrong, and what would you change? | [Findings](spring_2026_ID/findings/README.md), the [trip retrospective](spring_2026_ID/LESSONS_LEARNED.md), and the [numbered recommendations, R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
+| **2. Is it the right approach for us?** | Would a station like this meet our needs, with our sites, staff and budget? | [**SUITABILITY.md**](SUITABILITY.md): a short guide in plain language, based only on our experience |
+| **3. What did you learn?** | What went wrong, and what would you change? | For technical staff: [limitations and what to plan for](LIMITATIONS.md), the [findings](spring_2026_ID/findings/README.md), the [trip retrospective](spring_2026_ID/LESSONS_LEARNED.md), and the [numbered recommendations, R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
 | **4. How would we build or run one?** | Parts, cost, assembly, operation | [Documentation index](spring_2026_ID/docs/README.md), the [bills of materials](#replicating-this-design), and the [operator guide](spring_2026_ID/docs/OPERATOR_GUIDE.md) |
 
 Unfamiliar terms are in the [glossary](GLOSSARY.md).
@@ -158,7 +158,8 @@ reviewed by a human translator.
 
 ```
 README.md                 This page
-SUITABILITY.md            Would a station like this suit your needs?
+SUITABILITY.md            Is this the right approach for you? (plain language)
+LIMITATIONS.md            Technical limitations and what to plan for
 GLOSSARY.md               Terms and abbreviations
 LICENSE, NOTICE           Apache-2.0, and what it does not cover
 images/                   Photographs, with credits

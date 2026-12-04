@@ -20,7 +20,7 @@ To rebuild the PDFs:
 | [Recommendations](RECOMMENDATIONS.md) | What we would keep and what we would change (R1 to R37) |
 | [Split camera and compute architecture](SPLIT_ARCHITECTURE_DESIGN.md) | A design exploration for future deployments |
 
-See also [`SUITABILITY.md`](../../SUITABILITY.md) at the top of the repository.
+See also [`SUITABILITY.md`](../../SUITABILITY.md) (a plain-language decision guide) and [`LIMITATIONS.md`](../../LIMITATIONS.md) at the top of the repository.
 
 ## If you are building one
 

@@ -7,7 +7,7 @@ Related items are grouped under headings.
 Each item says what we saw, why it matters, and a rough cost where we have one.
 The items concern the station we built, the ORC software at the versions we
 tested, and planning for a pilot. For which of these each limitation comes from,
-see [SUITABILITY.md](../../SUITABILITY.md). For the evidence behind them, see the
+see [LIMITATIONS.md](../../LIMITATIONS.md). For the evidence behind them, see the
 [findings](../findings/README.md).
 
 ---

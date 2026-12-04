@@ -1,180 +1,118 @@
-# Would this suit your needs?
+# Is this the right approach for you?
 
-This page is for a National Society or other humanitarian organization that is
-considering a camera-based river monitoring station and wants to know what our
-experience can tell them.
+This page helps a program or operations manager decide whether a camera-based
+river monitoring station could meet their organization's needs. It is based only
+on our experience with two stations in Indonesia in 2026: one in use and one
+built and tested. We write about the technology. Decisions about how to use the
+readings are for you and your partners. Unfamiliar words are in the
+[glossary](GLOSSARY.md).
 
-**Scope.** It describes only what we saw at two stations in Indonesia in 2026,
-one deployed and one built and held for testing. It is not a general
-assessment of the OpenRiverCam software or of the measurement method. This was
-a research project. We cover the technology only. Terms and abbreviations are in the [glossary](GLOSSARY.md). Questions of hydrology, law, privacy and
-humanitarian decision-making belong to you and your partners.
+## What a station gives you
 
-**Reading the labels.** Every limitation below carries one label, so that a
-problem with our hardware is not mistaken for a problem with the software or
-the method.
+A camera on a pole beside a river records a short video every 30 minutes.
+Software measures how fast the water surface is moving. From this and the shape
+of the river channel, it estimates how much water is flowing, in cubic meters
+per second. The results are sent over the mobile network to a server, which is a
+computer on the internet that stores the results and shows them on a website.
+The picture at the top of the [README](README.md) is an example.
 
-| Label | Meaning |
-|---|---|
-| **Our station** | A choice in the hardware or integration we built. A different build could avoid it. |
-| **ORC software** | Behavior of ORC, ORC-OS or LiveORC at the version we tested. These are developed by [LocalDevices](https://github.com/localdevices), and newer versions may differ. |
-| **Method** | A property of image velocimetry (LSPIV) itself, including its need for a calibrated camera view. |
-| **Link** | The cellular connection between the station and the server. |
-| **Site** | Conditions at the location, such as light, viewing geometry and satellite visibility. |
-| **Planning** | Something to arrange before building. It is not a limitation of any of the above. |
+A station measures. It does not send an alert by itself. Alerts, alert levels and
+response plans are separate work.
 
-Where an item has more than one cause, it appears once per cause.
+## It may be a good fit if
 
-## What we built, and what we have shown
+- You need regular readings at one fixed place on a stream, canal or river.
+- A camera can see the water surface from a pole or wall, and you can get
+  permission to use that spot.
+- A university, a water or hydrology agency, or another technical partner can
+  help set up the station and check the results.
+- You have power at the site (from the electricity grid or from solar panels)
+  and mobile phone signal.
+- You want equipment made from parts that many suppliers sell. We designed the
+  station so that any one part can be replaced with ordinary hand tools and no
+  soldering. We have not timed this in the field.
 
-**Built.** A station with a sealed PoE camera, a Raspberry Pi 5 running ORC-OS,
-a power-management board and a cellular modem. It sends video and measurements
-to a LiveORC server. For each recorded clip, ORC produces an image like the one
-at the top of the [README](README.md), with the surface velocity, the water
-level and the discharge drawn on the camera frame. The Sukabumi station is
-solar powered and wakes every 30 minutes. Materials cost about USD 1,340 for
-the Sukabumi enclosure and electronics
-([bill of materials](spring_2026_ID/BOM_Sukabumi.md)). This excludes the solar
-panel, charge controller and battery, which were already installed at the site.
-The mains-powered Jakarta station is about USD 1,333, including a new pole,
-grounding and a UPS ([bill of materials](spring_2026_ID/BOM_Jakarta.md)). Both
-are bill-of-materials totals, not audited spend.
+## It may not be the right approach if
 
-**Shown.**
-- The station can be built from commodity parts by non-specialist staff, and
-  can be installed on a pole at an urban canal.
-- The camera can be calibrated to a surveyed site. The accepted calibration
-  has a camera-fit error of 0.037 m against a 5 cm target. This describes the
-  calibration, not the accuracy of a discharge measurement.
-- In clips where the water-level step failed, the surface-velocity step had
-  already succeeded, but the whole run was discarded (R14). Of the steps in the
-  chain, the water-level step was the one we examined most closely.
+- You need an alert that works as soon as the equipment is installed.
+- You have no technical partner to help with setup and checking.
+- You cannot confirm permission to use the site.
+- You need measurements that have already been checked against an independent
+  method. An independent check means measurements made in a different way, for
+  example by a specialist team with different equipment. We have not yet done
+  this.
+- You need many stations quickly. We have built two.
+- You only need the water level. A staff gauge (a marked scale fixed in the
+  river that people read by eye) or a water-level sensor may be simpler. A
+  station like this adds a flow measurement and a picture of the river.
 
-**Not shown.**
-- We have not validated discharge against an independent measurement across a
-  range of flows.
-- No warning, anticipatory action or other humanitarian decision has yet been
-  based on these data. A monitoring station is not an early-warning system.
-  Thresholds, communication and response are separate work that we did not do.
+## What you will need
 
-## Screening questions
+**People.**
+- Someone to install and look after the station. In our pilot, staff and
+  volunteers of PMI (Palang Merah Indonesia, the Indonesian Red Cross) did this.
+- A technical partner to survey the site and set up the measurement. A survey
+  measures the exact positions of points on the riverbank and the shape of the
+  river channel. The software uses these to learn the real size and position of
+  what the camera sees. This step is called calibration. In our pilot, the
+  partner was IPB (Institut Pertanian Bogor, a university).
+- Someone to look at the data and check it. In our pilot, BHLK (a partner
+  institution with data and standards expertise) offered to help.
 
-For each question, what we saw and where to read more.
+We have not measured how many staff hours installation and upkeep need.
 
-| Question | What we saw | Label | Read more |
-|---|---|---|---|
-| Can the camera see the water surface clearly across the section? | At Sukabumi, an urban canal with buildings close on both banks, the view and the sun angle limited the result. | Site | R16 in [recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md) |
-| Does optical water-level detection work in daylight at your site? | At Sukabumi, every rejection in a 200-capture sample fell between 06:00 and 19:00. None fell at night. Sun glint is the candidate cause. | ORC software | [Finding](spring_2026_ID/findings/optical_wl_daytime_glint.md) |
-| Do you have an independent water-level reference? | Our station had none, so a failed optical water level meant a lost measurement. | Our station | R1 |
-| Can you survey the site to the accuracy the calibration needs? | The method needs an accurate survey. At Sukabumi, satellite positioning (RTK) gave a check-point spread of about 1 m on two attempts, and a total-station survey by IPB gave 3.7 cm. The cause of the RTK result was not established. | Method, Site | [Survey salvage notes](survey/Sukabumi_survey_salvage_methodology.md), R2, R19, R20 |
-| Is the site allowed? | The Jakarta station was built for a site whose permission was expected but was not given in time. | Planning | R17 |
-| Do you have mains power? | Solar with a duty cycle works, but it adds startup time at every wake and several ways to fail. | Our station | R11 |
-| Is there cellular coverage, and a data plan you can keep funded? | The link was slow, and about half of the failed video uploads we examined ended in a connection reset. | Link | [Findings](spring_2026_ID/findings/README.md) |
-| Who can climb the pole, survey the site and reach the server? | The build needs no soldering. The survey and the server need skills and capacity that our partners IPB and BHLK provided or offered. | Planning | R2, R29 |
+**Money.** These are planned costs from our parts lists. They are not audited
+spending.
+- About USD 1,300 to 1,350 in materials for one station. We built a solar version
+  and a version powered from the grid. They cost about the same, but they include
+  different items. A solar panel and battery are extra if the site does not
+  already have them.
+- About USD 300 to 950 for a site survey by a contractor. This is our estimate.
+- Running costs are not yet listed in detail. They include a mobile data plan,
+  a server, spare parts and staff time. Keep the data plan paid, because without
+  it the station cannot send results. We have not worked out a yearly total. If
+  you want to plan one, ask us and we will help you list the items.
 
-## Limitations we saw
+**Time.** Plan for a few months between installing a station and having
+measurements that are calibrated and ready to use.
 
-### Our station
+## What we have shown, and what we have not
 
-- **Two systems control the wake cycle.** ORC-OS decides when to shut down. The
-  power board decides when to start. When processing did not finish, shutdown
-  was late. A missed wake could leave the next alarm unset. We recommend that
-  one process control the whole cycle (R10, R12).
-- **Timekeeping depended on a fragile connector.** The Raspberry Pi 5's
-  real-time-clock battery connector broke on both boards, which is why a
-  separate power board was reinstated late in the build. An industrial carrier board
-  with integrated storage, clock and power is the single change we would make
-  first (R37).
-- **Storage.** The USB drive we chose caused a boot fault and was removed, so
-  the operating system and the video shared one SD card. The disk then reached
-  the point at which old files are deleted (R25, R13). We recommend NVMe
-  storage.
-- **The low-cost camera.** It meets its specification, but recorded video
-  cannot be fetched over HTTP, so capture uses a live stream at about 15.5 Mbps
-  against the 20 Mbps the processing chain wants. Its light fires on every
-  power-on. We recommend checking these properties before buying (R25, R26).
-- **No independent water-level reference** (R1).
+**Shown.** A station built from common parts has been in place at an urban canal
+in Indonesia since April 2026 and has produced measurements, with some gaps in
+the data. This page describes our pilot only. We do not know of other National
+Societies that use this design, and we have not worked outside Indonesia.
 
-### ORC software
+**Not yet shown.**
+- The measurements have not been checked against an independent measurement.
+- No decision has yet been based on them.
+- At our site, the software often could not work out the water level from the
+  video on daytime recordings, so those recordings gave no measurement. Night
+  recordings worked better. We suggest a staff gauge or a water-level sensor next
+  to the camera, so that the water level does not depend on the video alone.
 
-These were found on ORC-OS 0.6.0, pyorc 0.9.4 to 0.9.9, and the LiveORC
-version on our server. The findings are written so that the maintainers can
-use them.
+## Questions to ask before you start
 
-- **Optical water-level detection fails in daylight at our site.** A local test
-  found that trying a hue-based method before a grayscale one passed nearly
-  every clip, and that passing the signal-to-noise gate does not by itself make
-  a level correct. This has not been applied to the station
-  ([test](spring_2026_ID/findings/wl_method_test_2026-09-14/README.md)).
-- **A failed water level discards the whole measurement**, including a
-  velocity that was computed successfully (R14).
-- **A duty-cycled station does not clear its upload backlog.** Source-verified
-  on ORC-OS 0.6.0 ([finding](spring_2026_ID/findings/orc_os_backlog_sync_starvation.md)).
-- **LiveORC returns an error on about 5.6% of video uploads** after storing
-  them, so the station records a clip as failed that the server holds
-  ([finding](spring_2026_ID/findings/liveorc_video_500_timeseries_collision_2026-09-03.md)).
-- **Editing the ORC-OS database directly is not durable.** The dashboard can
-  write its in-memory copy over the row (R23).
-- **Server and station versions depend on each other**, and the video store and
-  database must share one filesystem. A server upgrade obliges the stations to
-  follow, which a duty-cycled remote station cannot do on demand (R15).
+If the answer to some of these is "no" or "not sure," ask a partner for advice
+before you start. A "no" does not close the question.
 
-### Method
+1. Do you know what the readings will be used for?
+2. Is there a fixed place where a camera can see the water surface, with a pole
+   or wall to mount it on?
+3. Do you have written permission to use that place?
+4. Is there mobile phone signal and a power supply?
+5. Is there a partner who can survey the site and check the measurements?
+6. Who will look after the station and the data over the long term?
+7. Is there a budget for the survey, the data plan, the server and spare parts?
+8. Can you start with one station as a pilot before you expand?
 
-- **The result depends on the surveyed geometry.** The camera calibration and
-  the channel cross-section are inputs that the processing cannot reconstruct
-  afterward, so a survey error cannot be corrected later (R2).
-- **The result depends on what the camera can see.** Site geometry, lighting
-  and the position of the measurement line set limits that later work cannot change (R16).
-- **We did not compare the method with other methods.** For questions about the
-  method itself, see the
-  [upstream documentation](https://openrivercam.org/documentation/).
+## Where to go next
 
-## What to plan for
-
-These are things that we would put in a plan before building. Several of them
-were found only because someone did the work that revealed them.
-
-- **Confirm site access in writing before building for that site** (R17).
-- **Budget for the survey as skilled work,** with an independent check of a
-  different kind that can fail while the team is still on site (R2, R19, R20).
-  We estimate Rp 5 to 15 million per site (about USD 300 to 950) if the survey is contracted.
-- **Fund the data plan and configure an alert on its balance.** The station depends
-  on the uplink for everything it delivers.
-- **Build health monitoring in from the start.** ORC-OS reports enough for one
-  station watched by the people who built it. A fleet needs more (R4, R15).
-- **Build a test station first,** mains powered, always on and within reach
-  (R36).
-- **Write the division of responsibility into the agreement:** who builds, who
-  installs and maintains, who processes the data (R29).
-- **Decide how long raw video is kept** before the fleet grows (R22).
-- **Running costs are not itemized in this repository.** The bill of materials
-  covers purchase price only. Budget data plans, server hosting, survey and
-  staff time separately.
-
-## What worked
-
-- **The five design constraints:** commodity parts with more than one
-  supplier, no soldering, no specialist skills, common hand tools, any part
-  replaceable in five minutes (R30).
-- **A factory-sealed camera.** The unit it replaced had failed from trapped
-  humidity (R32).
-- **Spare relay channels** for a siren, beacon or alert, left free on purpose
-  (R31).
-- **A recovery kit and bilingual documentation** kept with the station (R33).
-- **Using the local staff-gauge zero and existing conventions** so output can
-  be filed with the people who already run a network (R34).
-- **An open software stack,** with no vendor lock-in in the processing chain
-  (R35).
-
-## Next steps
-
-- Read the [recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md), the
-  [findings](spring_2026_ID/findings/README.md) and the
-  [trip retrospective](spring_2026_ID/LESSONS_LEARNED.md).
-- Use the [glossary](GLOSSARY.md) for unfamiliar terms.
-- To build a station, start with the
+- **To talk to the team:** ask your American Red Cross or PMI contact to introduce
+  you, or open an [issue](https://github.com/tom-jordan23/openrivercam/issues) on
+  GitHub (a free account is needed). See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Technical staff and partners:** [technical limitations and what to plan
+  for](LIMITATIONS.md), the [findings](spring_2026_ID/findings/README.md) and
+  the [recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md).
+- **To build a station:** the
   [documentation index](spring_2026_ID/docs/README.md).
-- To ask a question or tell us what you found, open an
-  [issue](https://github.com/tom-jordan23/openrivercam/issues). See
-  [CONTRIBUTING.md](CONTRIBUTING.md).
