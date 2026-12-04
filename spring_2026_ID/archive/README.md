@@ -2,7 +2,7 @@
 
 These docs were the pre-trip plan as of departure (April 12, 2026). They are
 retained as historical reference. **For current status see the parent
-[README.md](../README.md), [TODO.md](../TODO.md), and
+[README.md](../README.md), [TODO.md](../../internal/TODO.md), and
 [LESSONS_LEARNED.md](../LESSONS_LEARNED.md).**
 
 What actually happened during the trip differed from this plan in two major

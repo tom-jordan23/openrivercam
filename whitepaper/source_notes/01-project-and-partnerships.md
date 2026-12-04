@@ -51,10 +51,10 @@
 
 **Primary sources:**
 
-- [`spring_2026_ID/ISSUE_LOG.md`](../../spring_2026_ID/ISSUE_LOG.md), ISS-FIELD-001.
+- [`internal/ISSUE_LOG.md`](../../internal/ISSUE_LOG.md), ISS-FIELD-001.
 - [`spring_2026_ID/LESSONS_LEARNED.md`](../../spring_2026_ID/LESSONS_LEARNED.md), §6.
 - [`spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md`](../../spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md), “What we did” and “The path forward.”
-- [`PROGRAM_TODO.md`](../../PROGRAM_TODO.md), TODO-211.
+- [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md), TODO-211.
 
 ## 3. Partnership evidence
 
@@ -70,7 +70,7 @@
 
 **Measured/documented contribution.** IPB performed the total-station re-survey that provided suitable control after two RTK surveys showed the need for a different method and underpins the deployed configuration.
 
-**Documented active collaboration.** [`PROGRAM_TODO.md`](../../PROGRAM_TODO.md), opening commitments and TODO-401, records that:
+**Documented active collaboration.** [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md), opening commitments and TODO-401, records that:
 
 - PMI and IPB agreed that IPB would analyze ORC data, integrate its rain gauges, and build a community-facing dashboard.
 - IPB installed three sets of rain gauges on August 22–23, 2026.
@@ -80,7 +80,7 @@ These are working-log facts and should be confirmed with IPB before publication.
 
 ### BHLK
 
-**Documented active collaboration.** [`PROGRAM_TODO.md`](../../PROGRAM_TODO.md) records that BHLK:
+**Documented active collaboration.** [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md) records that BHLK:
 
 - Asked to inspect the station hardware and receive the repository/install material.
 - Measured discharge at Sukabumi on August 21, 2026 and wanted a comparison with ORC output.
@@ -120,7 +120,7 @@ This supports the paper's central argument, but the exact allocation should be d
 
 **Documented.** Tom's questionnaire states that connectivity, hosting, repairs, consumables, and support are grant-funded through the end of calendar 2026, after which PMI must determine the arrangement.
 
-**Documented risk.** [`PROGRAM_TODO.md`](../../PROGRAM_TODO.md), TODO-208 and TODO-213, records:
+**Documented risk.** [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md), TODO-208 and TODO-213, records:
 
 - The current server cannot be sustained past the grant without a transition.
 - BHLK's server offer is not yet a migration plan.
@@ -138,4 +138,4 @@ This is strong evidence for the claim that open technology does not eliminate in
 - SIBAT participation is reported by Tom but not adequately documented in the repo.
 - BMKG interest requires verification.
 - The replication report is a draft prepared after an August 21 meeting and was not yet circulated at its August 31 version.
-- [`PROGRAM_TODO.md`](../../PROGRAM_TODO.md), TODO-202, says a formal repository license has not landed. The intent to share is documented, but legal reuse rights remain incomplete.
+- [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md), TODO-202, says a formal repository license has not landed. The intent to share is documented, but legal reuse rights remain incomplete.

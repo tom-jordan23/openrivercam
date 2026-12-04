@@ -80,7 +80,7 @@ However, [`manual/FACT_CHECK_REPORT.md`](../../manual/FACT_CHECK_REPORT.md) says
 
 ### What the repository does contain
 
-- Technical account access, credential, and offboarding notes in [`PROGRAM_TODO.md`](../../PROGRAM_TODO.md), especially TODO-209.
+- Technical account access, credential, and offboarding notes in [`internal/PROGRAM_TODO.md`](../../internal/PROGRAM_TODO.md), especially TODO-209.
 - An open item to decide retention before server migration; a working estimate of roughly 10 GB media/month.
 - Storage/deletion behavior and risks documented in findings and recommendations.
 - General network-security and access-control guidance in the older manual.

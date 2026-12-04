@@ -10,7 +10,7 @@ trip. This file tracks what's actually open *now*, post-trip.
 deployed station and the LiveORC server producing data. Work on handing this
 system to partner institutions, the public record, succession, and the
 next-generation hardware specification lives in
-[`../PROGRAM_TODO.md`](../PROGRAM_TODO.md) (TODO-201…299 handoff,
+[`PROGRAM_TODO.md`](PROGRAM_TODO.md) (TODO-201…299 handoff,
 TODO-301…399 next-gen) and uses its own G0–G2 priority ladder. The two files
 do not overlap.
 
@@ -170,7 +170,7 @@ appear to have hurt RTK at the Sukabumi canal site.
 PMI (Dewi Ariyani, NHQ) relayed IPB's request for API access on 2026-09-02,
 and Tom replied on 2026-09-03: *"I will proceed with providing API access to
 the team at IPB."* Provisioning is now live work — tracked as **TODO-209 in
-[`../PROGRAM_TODO.md`](../PROGRAM_TODO.md)**, since it is transition work
+[`PROGRAM_TODO.md`](PROGRAM_TODO.md)**, since it is transition work
 rather than station operations. The account model is already proven
 (TODO-115, 14 PASS / 0 FAIL).
 
@@ -1504,7 +1504,7 @@ Revisit if the partner list grows beyond IPB.
       replied the next day — TODO-104). TODO-112 completed **2026-08-27**,
       so `POST /api/video/` writes to the EBS volume and cannot threaten
       the root disk. Provisioning is live work; it is owned by **TODO-209**
-      in [`../PROGRAM_TODO.md`](../PROGRAM_TODO.md).
+      in [`PROGRAM_TODO.md`](PROGRAM_TODO.md).
 - [ ] Provision per TODO-209; the two `/admin/` forms are written up in
       `liveorc_server/README.md` under "Creating a partner or service account".
       **Superseded 2026-09-08 —
@@ -1867,7 +1867,7 @@ execs inside the webapp precisely to read local media), and `rename`/
 support at all.
 
 Full incident analysis and the phased procedure are in
-[`liveorc_server/MEDIA_VOLUME_RUNBOOK.md`](liveorc_server/MEDIA_VOLUME_RUNBOOK.md).
+[`liveorc_server/MEDIA_VOLUME_RUNBOOK.md`](../spring_2026_ID/liveorc_server/MEDIA_VOLUME_RUNBOOK.md).
 
 **Two landmines this exposed**, both worth fixing regardless: the
 reprocess runbook asserted a media backup was unnecessary "because the
@@ -3185,6 +3185,6 @@ WIB rows on the night the station died.
 The pre-trip task list (TODO-001 through TODO-022, all the day-by-day
 hardware/software/integration items, and the build-week checklists)
 is preserved in git history. Run
-`git log --follow -p spring_2026_ID/TODO.md` to read it. Anything from
+`git log --follow -p internal/TODO.md` to read it. Anything from
 that list that's still open post-trip is mentioned by reference under
 TODO-107 above.

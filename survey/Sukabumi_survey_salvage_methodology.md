@@ -240,7 +240,7 @@ For anyone who wants to go deeper:
 - `survey/AUTO_FIT_USAGE.md` — operator-facing "how to run it" guide, with the full CLI surface and common failure-mode troubleshooting.
 - `survey/ORC_FIT_STRATEGY.md` — the manual calibration procedure this automation complements. The salvage pipeline embodies the drop-one and geometric-spread rules described there.
 - `survey/ORC_OS_DOCKER.md` — Docker-based ORC-OS station setup; load test of the emitted `CameraConfig` JSON lives here.
-- `survey/NEXT_SESSION_PLAN.md` — cold-start document for picking up this work after a session gap.
+- `internal/NEXT_SESSION_PLAN.md` — cold-start document for picking up this work after a session gap.
 - `spring_2026_ID/survey_data/20260421_rerun_plan.md` — the correction pipeline that produces the inputs to this calibration step.
 - `spring_2026_ID/survey_data/corrections.md` — append-only log of every correction to the survey data, with SHA-256 hashes for audit.
 - `survey/outsourced_survey_brief.md` — the plan if re-survey is required.

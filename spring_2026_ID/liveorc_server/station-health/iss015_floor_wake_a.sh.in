@@ -6,7 +6,7 @@ set -u
 # Writes only into the staging directory /tmp/orc-floor-stage (the ssh user's own files, no sudo).
 # Does NOT touch /usr/local, /etc, systemd, the RTC, the schedule, wp5 or i2c. The dry-run
 # commands at the end change nothing (tested: restore/save --dry-run write no file, set no clock).
-# Plan: ISS-FIELD-015_FLOOR_DEPLOY_PLAN_2026-11-12.md sections 5 and 8. Needs Tom's approval to run.
+# Plan: internal/ISS-FIELD-015_FLOOR_DEPLOY_PLAN_2026-11-12.md sections 5 and 8. Needs Tom's approval to run.
 # The body is a function run with stdin from /dev/null.
 
 @@PAYLOAD@@

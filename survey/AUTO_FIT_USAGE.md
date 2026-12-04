@@ -205,7 +205,7 @@ On the Sukabumi salvage subset, the ORC-OS fit produces RMSE ≈ 5.1 cm (our pip
 
 - `AUTO_FIT_DESIGN.md` — technical design + decision record.
 - `Sukabumi_survey_salvage_methodology.md` — plain-English walkthrough, for non-specialist readers.
-- `NEXT_SESSION_PLAN.md` — state at last session, what to resume with.
+- `internal/NEXT_SESSION_PLAN.md` — state at last session, what to resume with.
 - `ORC_FIT_STRATEGY.md` — manual residual analysis, physical floor formulas, drop-one rules.
 - `ORC_OS_DOCKER.md` — docker station setup, ports, patches.
 - `spring_2026_ID/survey_data/20260421_rerun_plan.md` — correction pipeline that produces the inputs to this tool.

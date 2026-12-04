@@ -364,7 +364,7 @@ Per 2026-04-21 scope clarification: this design is a one-shot for Sukabumi only.
 
 - `ORC_FIT_STRATEGY.md` — physical-floor formula, drop-one loop, geometric-spread rules. This design implements its manual prescriptions in code.
 - `ORC_OS_DOCKER.md` — target environment for the output config.
-- `NEXT_SESSION_PLAN.md` — resume-cold summary; will point to this file during the build.
+- `internal/NEXT_SESSION_PLAN.md` — resume-cold summary; will point to this file during the build.
 - `spring_2026_ID/survey_data/20260421_rerun_plan.md` — the correction pipeline that produces the `output/` inputs to this system.
 - Agent-review artefacts (transient): `/tmp/auto_fit_review/sota_research.md` (committed summary in §11), reviewer reports synthesised into §10 decision record.
 - Spike artefacts (transient): `/tmp/auto_fit_spike/`.

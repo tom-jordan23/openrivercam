@@ -10,7 +10,7 @@ set -u
 # The body is a function run with stdin from /dev/null so nothing eats the script
 # from the ssh pipe.
 #
-# QUESTIONS IT ANSWERS (see ISS-FIELD-015_STATUS_2026-11-12.md section 6):
+# QUESTIONS IT ANSWERS (see internal/ISS-FIELD-015_STATUS_2026-11-12.md section 6):
 #   1. Did the Pi keep waking while the network was down?     -> section 1 (wp5d.log)
 #   2. Which sensor files are stranded, how many rows?        -> section 2
 #   3. What is in the video directory, and how is it dated?   -> section 3

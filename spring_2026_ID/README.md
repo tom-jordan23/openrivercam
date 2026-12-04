@@ -95,13 +95,13 @@ The original RTK process docs (`SURVEY_PROCESS_v3_base.md`, `SURVEY_PROCESS_v3_n
 | Path | Description |
 |------|-------------|
 | [SITES.md](SITES.md) | Site requirements, equipment lists, field conditions |
-| [TODO.md](TODO.md) | Active post-trip task list |
-| [ISSUE_LOG.md](ISSUE_LOG.md) | Problems encountered (build + field) and resolutions |
+| [TODO.md](../internal/TODO.md) | Active post-trip task list |
+| [ISSUE_LOG.md](../internal/ISSUE_LOG.md) | Problems encountered (build + field) and resolutions |
 | [LESSONS_LEARNED.md](LESSONS_LEARNED.md) | Trip retrospective and recommendations for next deployment |
 | [archive/](archive/) | Historic pre-trip planning docs (SCHEDULE.md, pre-trip TODO, departure checklists) |
 | [TRAVEL_AND_IMPORT.md](TRAVEL_AND_IMPORT.md) | Customs strategy, airline restrictions, packing (historical reference) |
 | [research/](research/) | 29 technical research documents |
-| [USB_DRIVE_CONTENTS.md](USB_DRIVE_CONTENTS.md) | USB stick and tackle box contents for PMI team |
+| [USB_DRIVE_CONTENTS.md](../internal/USB_DRIVE_CONTENTS.md) | USB stick and tackle box contents for PMI team |
 
 ## Generating PDFs
 

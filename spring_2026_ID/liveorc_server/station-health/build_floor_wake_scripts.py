@@ -12,7 +12,7 @@ Refuses to build unless: the three payload files have no uncommitted changes, th
 test suite passes, and the mutant check catches every broken copy. What is deployed is what was
 tested and what is in git.
 
-Plan: ISS-FIELD-015_FLOOR_DEPLOY_PLAN_2026-11-12.md. Never deploy via pi/deploy.sh (it writes
+Plan: internal/ISS-FIELD-015_FLOOR_DEPLOY_PLAN_2026-11-12.md. Never deploy via pi/deploy.sh (it writes
 the Pi clock into the Witty Pi RTC unconditionally).
 """
 import base64

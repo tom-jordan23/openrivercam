@@ -7,7 +7,7 @@ American Red Cross or on Tom, the collaboration now underway with IPB and BHLK,
 and the next-generation hardware specification.
 
 Day-to-day station and server operations stay in
-[`spring_2026_ID/TODO.md`](spring_2026_ID/TODO.md) (TODO-101…199). The two files
+[`TODO.md`](TODO.md) (TODO-101…199). The two files
 do not overlap. If an item is about keeping the deployed station producing data,
 it belongs there; if it is about what other institutions do with this work, or
 about the system outliving this grant, it belongs here.
@@ -70,7 +70,7 @@ are currently a person rather than a component.
 ## Priority
 
 The constraint is the transition, not a data outage, so this file uses its own
-ladder. Do not read these as the P0–P2 in `spring_2026_ID/TODO.md`, which mean
+ladder. Do not read these as the P0–P2 in `internal/TODO.md`, which mean
 something different.
 
 | Priority | Meaning |
@@ -121,7 +121,7 @@ finishing", not as "the money stops that day".
 
 ## How this file relates to the recommendations
 
-[`spring_2026_ID/docs/RECOMMENDATIONS.md`](spring_2026_ID/docs/RECOMMENDATIONS.md)
+[`spring_2026_ID/docs/RECOMMENDATIONS.md`](../spring_2026_ID/docs/RECOMMENDATIONS.md)
 is the source of record for **R1–R37**. This file schedules those
 recommendations; it does not restate them. Items cite the R-numbers and `ISS-*`
 identifiers they discharge.
@@ -399,7 +399,7 @@ under "Revoking access is not where you would look for it".
       built against a server that stops being paid for is a poor gift. §9 of the
       guide states the dates; that is the written record, not the conversation.
 
-**Related:** TODO-104, TODO-115 (`spring_2026_ID/TODO.md`), TODO-401.
+**Related:** TODO-104, TODO-115 (`internal/TODO.md`), TODO-401.
 
 ---
 
@@ -412,7 +412,7 @@ under "Revoking access is not where you would look for it".
 | **Status** | OPEN |
 | **Priority** | G0 · December |
 | **Opened** | 2026-09-03 |
-| **Parent** | TODO-118 (`spring_2026_ID/TODO.md`) |
+| **Parent** | TODO-118 (`internal/TODO.md`) |
 
 `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md` is committed to a public
 repository while its own header reads *"draft for internal review — not yet
@@ -491,9 +491,9 @@ repository breaks existing clones and forks and needs an explicit decision.
 
 **(b) Production identifiers.** EC2 instance ID and public IPv4 in
 `spring_2026_ID/liveorc_server/MEDIA_VOLUME_RUNBOOK.md`,
-`spring_2026_ID/ISSUE_LOG.md`, `spring_2026_ID/TODO.md`, and two
+`internal/ISSUE_LOG.md`, `internal/TODO.md`, and two
 `liveorc_server/station-health/*.sh` scripts; Tailscale addresses in
-`spring_2026_ID/RECOVERY_JAKARTA.md`. Note this partly resolves itself through
+`internal/RECOVERY_JAKARTA.md`. Note this partly resolves itself through
 TODO-208 — an instance that no longer exists is not a disclosure.
 
 **(c) Hygiene.** `.claude/.claude/agents/` duplicates `.claude/agents/` verbatim
@@ -714,7 +714,7 @@ battery. A 9× increase in capture length walks straight into it.
 | **Status** | OPEN |
 | **Priority** | G1 — on the November gate |
 | **Opened** | 2026-09-03 |
-| **Parent** | TODO-108 (`spring_2026_ID/TODO.md`) |
+| **Parent** | TODO-108 (`internal/TODO.md`) |
 
 BHLK asked to see an ORC device directly, including the equipment inside the
 box. The Jakarta station is built, complete, and has sat unpowered at Wisma PMI

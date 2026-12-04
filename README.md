@@ -33,8 +33,8 @@ it: the station that carries the camera, and what happened when it went outside.
 
 **As of 2026-09-03.** For the detail behind this table, see
 [`spring_2026_ID/README.md`](spring_2026_ID/README.md); for open work, see
-[`spring_2026_ID/TODO.md`](spring_2026_ID/TODO.md) and
-[`PROGRAM_TODO.md`](PROGRAM_TODO.md).
+[`internal/TODO.md`](internal/TODO.md) and
+[`internal/PROGRAM_TODO.md`](internal/PROGRAM_TODO.md).
 
 | Site | State |
 |------|-------|
@@ -62,7 +62,7 @@ context. Two are defects in upstream software rather than in our own work:
 | [Anatomy of the upload failures](spring_2026_ID/findings/sukabumi_upload_failures_anatomy_2026-09-03.md) | Nine post-outage failures resolve to three distinct faults, not one. |
 | [Duty cycle and the 4.8-day outage](spring_2026_ID/findings/sukabumi_duty_cycle_2026-08-28_outage.md) | Reconstructed from 5,714 recorded boots. The cause was an unfunded prepaid SIM; the station was awake and healthy throughout. |
 
-Also: [`ISSUE_LOG.md`](spring_2026_ID/ISSUE_LOG.md) tracks every build and field
+Also: [`ISSUE_LOG.md`](internal/ISSUE_LOG.md) tracks every build and field
 issue with its resolution, and
 [`LESSONS_LEARNED.md`](spring_2026_ID/LESSONS_LEARNED.md) is the trip
 retrospective.
@@ -129,7 +129,7 @@ cd spring_2026_ID/docs
 
 ```
 README.md                 This page
-PROGRAM_TODO.md           Handoff and next-generation hardware work
+internal/PROGRAM_TODO.md           Handoff and next-generation hardware work
 
 spring_2026_ID/           The 2026 deployment — the bulk of the work
 ├── docs/                 Field documentation, PDF/deck build pipeline, figures
@@ -155,7 +155,7 @@ prior_work/               Archived research predating this deployment
 
 Where documentation overlaps, this page carries the short dated status and points
 outward; `spring_2026_ID/README.md` carries deployment detail; `TODO.md` and
-`PROGRAM_TODO.md` are the working logs. Status is maintained in one place per
+`internal/PROGRAM_TODO.md` are the working logs. Status is maintained in one place per
 fact.
 
 ---
@@ -179,7 +179,7 @@ the design.
 
 **A formal licence file has not landed yet**, which means the repository does
 not yet say this in the way a licence does. That is being fixed — see TODO-202
-in [`PROGRAM_TODO.md`](PROGRAM_TODO.md). In the meantime, take the paragraph
+in [`internal/PROGRAM_TODO.md`](internal/PROGRAM_TODO.md). In the meantime, take the paragraph
 above as the intent and get in touch if you need something more definite.
 
 Two items here are **not ours to license** and are excluded from whatever

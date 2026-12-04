@@ -258,7 +258,7 @@ Tom’s September 23, 2026 clarification establishes the two-installation scope 
 - `README.md`
 - `spring_2026_ID/README.md`
 - `spring_2026_ID/findings/`
-- `spring_2026_ID/ISSUE_LOG.md`
+- `internal/ISSUE_LOG.md`
 - `spring_2026_ID/LESSONS_LEARNED.md`
 - `spring_2026_ID/docs/RECOMMENDATIONS.md`
 - `spring_2026_ID/docs/REPLICATION_RECOMMENDATIONS.md`

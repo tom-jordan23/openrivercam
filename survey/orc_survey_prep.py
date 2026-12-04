@@ -117,7 +117,7 @@ def classify(label: str) -> str:
     2026 this was caught and patched by hand — the re-shoots were
     dropped from the XS set after the fact. See
     ``spring_2026_ID/survey_data/sukabumi_handoff/`` for the cleaned
-    files and the ``NEXT_SESSION_PLAN.md`` 'Known traps' entry.
+    files and the ``internal/NEXT_SESSION_PLAN.md`` 'Known traps' entry.
 
     Upstream fix options (pick one before the next site):
       1. Add a ``.2`` re-shoot filter at the XS-bucket edge here, so

@@ -330,7 +330,7 @@ echo
 echo "${C_BOLD}Next steps:${C_RESET}"
 echo "  1) In the dashboard, open a recent video and click Process."
 echo "     ⚠ DO NOT open the camera_config edit form — it will clobber h_ref"
-echo "       (see ISS-FIELD-003 in spring_2026_ID/ISSUE_LOG.md)."
+echo "       (see ISS-FIELD-003 in internal/ISSUE_LOG.md)."
 echo "  2) Watch logs:"
 echo "       docker compose logs orcapi -f | grep -E 'water level|Process|transect|Error'"
 echo "  3) Expect log line 'Water level set to 617.065 m.' — confirms h_ref took."

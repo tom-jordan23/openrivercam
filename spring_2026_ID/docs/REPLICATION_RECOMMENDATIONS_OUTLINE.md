@@ -129,7 +129,7 @@ long-wake events run at 1.59/h inside maintenance windows against 0.18/h outside
 Two outages remain unexplained. An earlier statistical association between long
 wakes and outage onsets is **withdrawn** — maintenance mode was generating both
 terms.
-Source: `spring_2026_ID/ISSUE_LOG.md` ISS-FIELD-010.
+Source: `internal/ISSUE_LOG.md` ISS-FIELD-010.
 
 **4.3 Daytime water-level failure.** Sukabumi has no water-level sensor and falls
 back to optical water-level detection. Over 2026-07-08→14, sampled daytime
@@ -144,7 +144,7 @@ Source: `spring_2026_ID/findings/optical_wl_daytime_glint.md`.
 **4.4 Data delivery.** Approximately half of all captured video did not reach the
 server. A separate 12-day gap in the video record occurred while the station was
 operating normally.
-Source: `spring_2026_ID/ISSUE_LOG.md` ISS-FIELD-009, ISS-FIELD-008.
+Source: `internal/ISSUE_LOG.md` ISS-FIELD-009, ISS-FIELD-008.
 
 *Figure candidates: (a) availability timeline showing the 13 outages against the
 observation window, with maintenance-mode windows shaded; (b) the day/night S/N
@@ -168,7 +168,7 @@ the salvage calibration in use (4.61 cm RMSE on a six-GCP subset) supports trend
 monitoring but not certified discharge. Cost: **Rp 5–15 M per site**. Include the
 contract terms that manage the known risks — RTK Fixed status only, equipment
 model and RMSE specified in the SOW, one consistent vertical datum.
-Source: `spring_2026_ID/ISSUE_LOG.md` ISS-FIELD-002; `survey/outsourced_survey_brief.md`;
+Source: `internal/ISSUE_LOG.md` ISS-FIELD-002; `survey/outsourced_survey_brief.md`;
 `survey/research/professional_surveyor_and_escape_hatch.md`.
  - Sub-point: carry an independent in-field check of a different type, so a failed
    survey is caught on site rather than in post-processing.
@@ -196,14 +196,14 @@ long enough to establish an interactive session. Diagnostic state should travel
 with the routine data upload. Basis: an operating station was recorded as
 unavailable because monitoring depended on a connection path that never opened
 within the wake window.
-Source: `spring_2026_ID/ISSUE_LOG.md` ISS-FIELD-010.
+Source: `internal/ISSUE_LOG.md` ISS-FIELD-010.
 
 **R6 — Instrument the power system; record voltage and current as paired
 samples.** Voltage alone cannot separate a battery fault from a load fault. Size
 for the worst case: the sleep-phase budget was initially understated by 25%
 (118 Wh/day against 94 Wh/day estimated), reducing calculated autonomy from
 3.2 days to 2.5 days.
-Source: `spring_2026_ID/ISSUE_LOG.md` ISS-001; `spring_2026_ID/TODO.md` TODO-117.
+Source: `internal/ISSUE_LOG.md` ISS-001; `internal/TODO.md` TODO-117.
 
 **R7 — Reconcile captured data against received data automatically.** Video and
 sensor data travel independent paths and fail independently; neither confirms the
@@ -273,7 +273,7 @@ addresses three separate problems at once:
 Also note: the cost of a move is a re-survey, a re-calibration and fresh site
 permission; and written site permission should be in hand before any unit is built
 for a specific site.
-Source: `spring_2026_ID/LESSONS_LEARNED.md` §6; `spring_2026_ID/ISSUE_LOG.md` ISS-FIELD-001.
+Source: `spring_2026_ID/LESSONS_LEARNED.md` §6; `internal/ISSUE_LOG.md` ISS-FIELD-001.
 
 ## 9. Division of responsibility — 0.5 p
 

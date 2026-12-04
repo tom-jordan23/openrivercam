@@ -12,7 +12,7 @@ set -u
 #   6. orc-clock-floor save (seeds the floor; the script itself refuses unless chrony is synced)
 # NEVER: pi/deploy.sh, wp5, i2c, the RTC, the schedule, a reboot, starting the unit mid-wake.
 # Stops at the first failed step and prints what was and was not done. Rollback: iss015_floor_rollback.sh.
-# Plan: ISS-FIELD-015_FLOOR_DEPLOY_PLAN_2026-11-12.md sections 4, 8, 10.
+# Plan: internal/ISS-FIELD-015_FLOOR_DEPLOY_PLAN_2026-11-12.md sections 4, 8, 10.
 # The body is a function run with stdin from /dev/null.
 
 @@PAYLOAD@@

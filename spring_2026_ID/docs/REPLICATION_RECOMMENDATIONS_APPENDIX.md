@@ -561,7 +561,7 @@ duty-cycled.
 | Survey scope of work | `survey/outsourced_survey_brief.md` |
 | Survey error analysis | `survey/research/professional_surveyor_and_escape_hatch.md` |
 | Optical water-level finding and dataset | `spring_2026_ID/findings/optical_wl_daytime_glint.md` |
-| Field issue log | `spring_2026_ID/ISSUE_LOG.md` |
+| Field issue log | `internal/ISSUE_LOG.md` |
 | Availability analysis tool | `spring_2026_ID/liveorc_server/station-health/station_gaps.py` |
 | Indonesian hydrometric standards | `spring_2026_ID/research/indonesia_hydrometric_standards.md` |
 | Lessons learned | `spring_2026_ID/LESSONS_LEARNED.md` |

@@ -8,7 +8,7 @@
 > Phase 3 of the auto-fit roadmap is finished.
 >
 > **For the current next-step plan**, see
-> `spring_2026_ID/TODO.md` TODO-101 (configure deployed Sukabumi
+> `internal/TODO.md` TODO-101 (configure deployed Sukabumi
 > station with the salvage CameraConfig) and the parent `README.md`.
 > Document below is retained for the "Known traps" section and the
 > field-day correction-pipeline command sequence — both are still
@@ -88,7 +88,7 @@ Diagnosis: pyorc 0.9.4 was written against older xarray. xarray 2026.x rejects `
 ### Uncommitted changes (as of pause)
 
 Likely includes (verify with `git status`):
-- `survey/NEXT_SESSION_PLAN.md` (this pause note + previous "Known traps" entries)
+- `internal/NEXT_SESSION_PLAN.md` (this pause note + previous "Known traps" entries)
 - `survey/ORC_OS_DOCKER.md` (the xarray pin entry I added — Tom rejected this direction, so **this edit should probably be reverted**)
 - `rainbow-sensing/orc-os/Dockerfile` (gitignored but touched — the xarray pin I added — **revert**)
 - `survey/orc_auto_fit.py` — filename rename to `sukabumi_autofit_camera_calibration.json` and related (prior work, valid, keep)
