@@ -1,0 +1,20 @@
+OpenRiverCam in Indonesia: field deployment record
+
+Copyright 2026 the contributors to this repository.
+
+This repository documents work carried out by the American Red Cross with
+Palang Merah Indonesia (PMI) and partners. It is licensed under the Apache
+License, Version 2.0 (see LICENSE).
+
+Third-party software and designs
+--------------------------------
+This repository does not contain the OpenRiverCam measurement software. ORC,
+ORC-OS and LiveORC are developed by LocalDevices and are licensed by their
+authors under their own terms:
+  https://github.com/localdevices/ORC
+  https://github.com/localdevices/ORC-OS
+
+Product names, trademarks and logos mentioned in this repository belong to
+their owners. Bills of materials and research notes refer to commercial
+products for identification only. Their inclusion does not imply endorsement
+by, or any affiliation with, the manufacturers or sellers.
