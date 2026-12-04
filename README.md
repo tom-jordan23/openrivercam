@@ -186,7 +186,6 @@ You can skip these on a first read. They are working or earlier material:
 ```
 internal/                 Working records: task lists, issue log, plans
 rc-box/                   Earlier hardware platform specification and research
-manual/                   Humanitarian river monitoring manual (earlier material)
 prior_work/               Research from before this deployment
 ```
 
@@ -208,8 +207,7 @@ The code, documentation, build notes and installation instructions in this
 repository are licensed under the [Apache License 2.0](LICENSE). Partner
 institutions are welcome to study, copy and build on the design.
 
-Three things are **not** covered by that license: the third-party
-flow-measurement guide redistributed under `manual/`, the partner logos under
+Two things are **not** covered by that license: the partner logos under
 `spring_2026_ID/docs/logos/`, and the photographs in `images/`, which are
 credited to AmCross / PMI OpenRiverCam Team. See [NOTICE](NOTICE).
 

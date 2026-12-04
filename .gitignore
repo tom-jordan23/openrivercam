@@ -107,3 +107,6 @@ spring_2026_ID/docs/build_index.py
 
 # Unpublished working drafts (kept locally, not part of the public tree)
 whitepaper/
+
+# Earlier manual draft (kept locally, not part of the public tree)
+manual/
