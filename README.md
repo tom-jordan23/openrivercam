@@ -40,7 +40,7 @@ four steps.
 |---|---|---|
 | **1. What is it?** | What does this do, and what did you build? | This page |
 | **2. Would it suit us?** | Is a station like this suitable for our sites, staff and budget? | [**SUITABILITY.md**](SUITABILITY.md), written from our experience only, with each limitation attributed to our station, the ORC software, or the method |
-| **3. What did you learn?** | What went wrong, and what would you change? | [Findings](spring_2026_ID/findings/README.md) and [numbered recommendations, R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
+| **3. What did you learn?** | What went wrong, and what would you change? | [Findings](spring_2026_ID/findings/README.md), the [trip retrospective](spring_2026_ID/LESSONS_LEARNED.md), and the [numbered recommendations, R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
 | **4. How would we build or run one?** | Parts, cost, assembly, operation | [Documentation index](spring_2026_ID/docs/README.md), the [bills of materials](#replicating-this-design), and the [operator guide](spring_2026_ID/docs/OPERATOR_GUIDE.md) |
 
 Unfamiliar terms are in the [glossary](GLOSSARY.md).
@@ -99,7 +99,7 @@ IPB and BHLK is in preparation.
 
 | Material | Path |
 |---|---|
-| Bills of materials, costed. About USD 1,340 in materials for the Sukabumi enclosure and electronics. This excludes the solar panel, charge controller and battery, which were already installed at the site. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
+| Bills of materials, costed. About USD 1,340 for the Sukabumi enclosure and electronics, which excludes the solar panel, charge controller and battery already installed at the site. About USD 1,333 for the Jakarta mains-powered station, which includes a new pole, grounding and a UPS. Both are bill-of-materials totals, not audited spend. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
 | Assembly guides: full build and commissioning, English and Indonesian | [`ASSEMBLY_SUKABUMI.md`](spring_2026_ID/docs/ASSEMBLY_SUKABUMI.md) · [`ASSEMBLY_JAKARTA.md`](spring_2026_ID/docs/ASSEMBLY_JAKARTA.md) |
 | Wiring: power distribution, GPIO, relay | [`WIRING_SUKABUMI.md`](spring_2026_ID/docs/WIRING_SUKABUMI.md) · [`WIRING_JAKARTA.md`](spring_2026_ID/docs/WIRING_JAKARTA.md) · [`diagrams/`](spring_2026_ID/diagrams/) |
 | Survey procedures | [`survey/`](survey/) · [`Sukabumi_survey_salvage_methodology.md`](survey/Sukabumi_survey_salvage_methodology.md) |

@@ -30,10 +30,13 @@ Where an item has more than one cause, it appears once per cause.
 **Built.** A station with a sealed PoE camera, a Raspberry Pi 5 running ORC-OS,
 a power-management board, and a cellular modem, sending video and
 measurements to a LiveORC server. The Sukabumi station is solar powered and
-wakes every 30 minutes. Materials cost about USD 1,340 for the enclosure and
-electronics. This excludes the solar panel, charge controller and battery,
-which were already installed at the site
-([bill of materials](spring_2026_ID/BOM_Sukabumi.md)).
+wakes every 30 minutes. Materials cost about USD 1,340 for the Sukabumi
+enclosure and electronics ([bill of materials](spring_2026_ID/BOM_Sukabumi.md)).
+This excludes the solar panel, charge controller and battery, which were already
+installed at the site. The mains-powered Jakarta station is about USD 1,333,
+including a new pole, grounding and a UPS
+([bill of materials](spring_2026_ID/BOM_Jakarta.md)). Both are bill-of-materials
+totals, not audited spend.
 
 **Shown.**
 - The station can be built from commodity parts by non-specialist staff, and
@@ -166,8 +169,9 @@ were learned only because someone did the work that made them visible.
 
 ## Next steps
 
-- Read the [recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md) and the
-  [findings](spring_2026_ID/findings/README.md).
+- Read the [recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md), the
+  [findings](spring_2026_ID/findings/README.md) and the
+  [trip retrospective](spring_2026_ID/LESSONS_LEARNED.md).
 - Use the [glossary](GLOSSARY.md) for unfamiliar terms.
 - To build a station, start with the
   [documentation index](spring_2026_ID/docs/README.md).

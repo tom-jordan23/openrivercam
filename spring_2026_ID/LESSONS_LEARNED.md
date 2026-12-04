@@ -1,7 +1,10 @@
 # Lessons Learned — Indonesia Spring 2026 Deployment
 
-Observations and recommendations for future ORC deployments. Updated during
-the April 2026 field trip.
+Observations and recommendations for future ORC deployments, written with the
+benefit of hindsight. Each entry says what happened, what it meant, and what we
+would do differently. They describe our planning and design, and they come from a
+research project. Begun during the April 2026 field trip and updated to
+September 2026.
 
 ---
 
@@ -52,10 +55,9 @@ Jakarta. Products vary greatly between markets: an "outdoor Cat6 cable"
 in Glodok may not be shielded, a "12V battery" defaults to lead-acid,
 and wood dimensions follow metric conventions not imperial.
 
-The local PMI team was willing to help source parts but didn't know
-where to look for specialized items. They know where to buy general
-hardware, but not where an electrician buys shielded structured cabling
-or where a solar installer buys LiFePO4 batteries.
+The local PMI team was glad to help source parts. Specialist items such as
+shielded structured cabling and LiFePO4 batteries are bought through different
+channels from general hardware, and our specifications did not say which.
 
 **Impact:** Procurement consumed most of Days 1-2 in Jakarta. We visited
 Azko (hardware), Mangga Dua (cabling distributors), Glodok (electronics
@@ -249,7 +251,7 @@ expected. During the trip, that permission did not come through —
 ultimately we returned to the US without deploying the Jakarta
 station. The work was not wasted (the station is built and tested),
 but the assumption that "we will sort the permission while we build"
-turned out to be load-bearing in a way it shouldn't have been.
+carried more weight than we had planned for.
 
 **Impact:** A built-but-not-deployed station is the worst outcome on
 the procurement axis: the kit is paid for, packed, flown, and back —
@@ -257,8 +259,7 @@ without producing any data. The station now has to either be deployed
 to a different site (with whatever site-specific design constraints
 that brings) or warehoused until a site is identified. We are
 re-engaging IPB (Bogor University) for site selection — which is the
-right partner to find a viable location, but is a delay that should
-not have been necessary.
+right partner to find a viable location, but adds time to the schedule.
 
 **Recommendation for next time:**
 - **Site permission is a P0 prerequisite, not a parallel workstream.**
@@ -268,11 +269,10 @@ not have been necessary.
   (e.g. install on the partner's own premises or a public bridge with
   a clear regulatory path) — or pick a different site.
 - **Engage local academic / domain partners for site selection.** PMI
-  has the deployment relationships but not necessarily the
-  hydrological judgment for "which urban canal would actually be
-  useful to monitor." A domain partner like IPB or another local
-  university adds the rigour and reduces the chance that a politically-
-  available site is chosen over a hydrologically-useful one.
+  brings the deployment relationships. A domain partner like IPB or
+  another local university adds hydrological judgment about which urban
+  canal would be most useful to monitor, and reduces the chance that a
+  site chosen for ease of access proves less useful for measurement.
 - **Treat the bench-built station as a soak rig.** Once it's clear a
   station won't deploy on the planned trip, rotate it to "extended
   bench / long-term burn-in" mode rather than packing and flying it.
@@ -299,8 +299,8 @@ GCP3 drifted 89 cm, GCP4 drifted 75 cm, GCP2 drifted 29 cm. The data
 is salvageable for a 6-GCP subset calibration via subset search
 (4.6 cm RMSE), but is unfit for certified discharge measurement.
 
-**Impact:** Two field days of surveyor time produced one survey of
-borderline-usable quality. The salvage calibration is sufficient to
+**Impact:** Two field days produced one survey of borderline-usable
+quality. The salvage calibration is sufficient to
 demonstrate the pipeline end-to-end at the site, but the absolute
 discharge numbers it produces inherit a multiplicative scaling error
 of similar magnitude to the geometric noise. We are now arranging an
@@ -513,10 +513,10 @@ local language, community trust, long-term site presence, volunteer
 networks, and operational continuity live.
 
 **Impact:** When responsibilities overlap or shift ad-hoc, things fall
-between the cracks — field diagnostics land in research inboxes where
-they wait for a PhD schedule, or the research team gets pulled into
-running day-to-day station support they're not set up for. Both sides
-move slower than they should.
+between the cracks — field diagnostics can reach the research
+team without a clear route to the people who can act on them, or the
+research team is drawn into day-to-day station support. Both sides move
+more slowly.
 
 **Recommendation for next time:**
 - **University role — technology.** Hardware and software design, BOM
@@ -571,13 +571,11 @@ worth stating plainly: ORC-OS retries only clips in its `QUEUE` state,
 and a failed upload goes to `FAILED`. Nothing moves a clip from `FAILED`
 back to `QUEUE`. So every failed upload was permanent by default, and the
 station reported "0 videos left to synchronize" while thousands of clips
-sat unsent. That message was accurate and deeply misleading at the same
-time.
+sat unsent. That message was accurate, and it was easy to misread.
 
 Meanwhile the station's disk manager deletes the oldest video when free
 space runs low, and it does not check whether a clip has been uploaded
-first. Un-synced clips were therefore on a deletion timer that nobody was
-watching.
+first. Un-synced clips were therefore on a deletion timer that no monitor tracked.
 
 **Impact:** 1,866 clips were permanently lost — deleted locally before
 they were ever uploaded. A further 1,171 clips (11.29 GB, covering
@@ -589,12 +587,11 @@ Establishing those numbers was itself expensive. The station's own sync
 status could not be trusted — it reports what the station believes, not
 what the server holds — so the backlog had to be reconciled clip by clip
 against the server's records, matching timestamps to the second and
-comparing file sizes byte for byte. Several earlier estimates were wrong
-by large margins before that was done.
+comparing file sizes byte for byte. Our earlier estimates differed
+widely from the reconciled figures.
 
-The failures also went unnoticed for a long time. A separate 4.8-day
-outage ran for five days before anyone observed it, because nothing was
-watching for the *absence* of new data.
+A separate 4.8-day interruption was identified only after it ended, because no
+check looked for the *absence* of new data.
 
 **Recommendation for next time:**
 
@@ -647,4 +644,4 @@ watching for the *absence* of new data.
 
 ---
 
-*Last updated: 2026-09-22*
+*Last updated: 2026-09-22. Part of the project record; the main entry point is the [README](../README.md).*
