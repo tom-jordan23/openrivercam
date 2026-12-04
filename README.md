@@ -84,19 +84,40 @@ data. The station measures. Alerting and response are separate work.
 
 ## What we found
 
-The [`findings/`](spring_2026_ID/findings/README.md) folder holds eleven
-documents from the deployed station, each readable without prior context. Each
-is labeled by the part of the system it concerns. Two concern the behavior of
-upstream software at the versions we tested. The table shows five of the
-eleven.
+**Is it viable?** A station built from common parts has produced measurements at
+one urban canal in Indonesia since April 2026, on a 30-minute cycle. The
+approach works as a measurement tool. Three things are still open. The
+discharge values have not been checked against an independent measurement. No
+decision has yet been based on them. And the software's water-level detection
+often failed in daylight at our site, so we recommend a separate water-level
+reference (a staff gauge or a sensor) next to the camera.
 
-| Finding | What it establishes |
-|---|---|
-| [Optical water level fails through daylight](spring_2026_ID/findings/optical_wl_daytime_glint.md) | Every optical water-level rejection in a 200-capture sample fell between 06:00 and 19:00. None fell at night. A failed level costs the whole discharge measurement, not only the level. |
-| [A duty-cycled station does not clear its sync backlog](spring_2026_ID/findings/orc_os_backlog_sync_starvation.md) | Source-verified against ORC-OS 0.6.0 and reproduced in a local harness. Relevant to upstream. |
-| [LiveORC returns 500 on some video uploads](spring_2026_ID/findings/liveorc_video_500_timeseries_collision_2026-09-03.md) | A one-to-one field collision, not a transport fault. The clips are on the server, and the station records them as failed. Relevant to upstream. |
-| [The upload failures: three distinct faults](spring_2026_ID/findings/sukabumi_upload_failures_anatomy_2026-09-03.md) | Nine failures were three distinct faults, not one. |
-| [Optical water-level test](spring_2026_ID/findings/wl_method_test_2026-09-14/README.md) | A hue-based method passed nearly every clip in a local test. Passing the signal-to-noise gate does not make a level correct. |
+**What skills and effort does it need?**
+- **Building** needs no soldering or custom parts, by design. Parts are common
+  and replaceable.
+- **The site survey is the skilled step.** It needs a survey partner, such as a
+  university, and we estimate about USD 300 to 950 per site if contracted. Our
+  first two attempts with satellite positioning were not accurate enough at this
+  site. A total-station survey by IPB worked.
+- **Plan for a few months** from installation to calibrated measurements.
+- **Running a station** needs someone to look after it, a mobile data plan, a
+  server and a person who checks the data. We have not yet measured the staff
+  hours or itemized the running costs.
+
+**Where might it be a good fit?** Where you need regular readings at one fixed
+place on a stream, canal or river. A camera must be able to see the water
+surface from a pole or wall. You need site permission, power, mobile signal and
+a technical partner. We suggest starting with one pilot station. It is not the
+right approach if you need an alert as soon as the equipment is installed, or
+many stations quickly.
+
+**Detailed findings:** the [`findings/`](spring_2026_ID/findings/README.md) folder
+has eleven documents from the deployed station, each labeled by the part of the
+system it concerns.
+
+For more, see the [decision guide](SUITABILITY.md), the [technical limitations
+and what to plan for](LIMITATIONS.md) and the [numbered
+recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md).
 
 <p>
   <img src="images/camera-view-day.jpg" alt="A daytime frame from the station camera" height="240">
