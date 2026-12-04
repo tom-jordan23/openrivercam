@@ -1,6 +1,6 @@
 # Images
 
-Photographs from the Indonesia deployment, April to August 2026.
+Photographs and camera images from the Indonesia deployment, 2026. The photographs show the site and the equipment.
 
 **Credit:** AmCross / PMI OpenRiverCam Team. (AmCross is the American Red Cross.)
 
@@ -20,7 +20,9 @@ Files are resized for the web and carry no embedded metadata.
 | [`measuring-targets-in-channel.jpg`](measuring-targets-in-channel.jpg) | Placing and measuring control targets in the channel with a tape |
 | [`total-station-survey.jpg`](total-station-survey.jpg) | Surveying the reach with a total station |
 | [`total-station-survey-team.jpg`](total-station-survey-team.jpg) | The survey team at the total station, with PMI volunteers |
-| [`training-session.jpg`](training-session.jpg) | A hydrometeorology training session |
+| [`camera-view-calibration-overlay.jpg`](camera-view-calibration-overlay.jpg) | A frame from the station camera with the surveyed control points and the two surveyed cross-sections drawn over it. The overlay is approximate and is used to find the points in the image. |
+| [`camera-view-day.jpg`](camera-view-day.jpg) | A daytime frame from the station camera |
+| [`camera-view-night.jpg`](camera-view-night.jpg) | A night frame from the station camera (infrared, monochrome) |
 | [`enclosure-interior.jpg`](enclosure-interior.jpg) | Inside a built enclosure: DIN-rail components and wiring |
 | [`power-supply-and-terminals.jpg`](power-supply-and-terminals.jpg) | A 12 V DIN-rail power supply and terminal blocks |
 | [`assembled-units-on-bench.jpg`](assembled-units-on-bench.jpg) | Two assembled station enclosures on a bench |

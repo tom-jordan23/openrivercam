@@ -79,6 +79,13 @@ eleven.
 | [The upload failures: three distinct faults](spring_2026_ID/findings/sukabumi_upload_failures_anatomy_2026-09-03.md) | Nine failures were three distinct faults, not one. |
 | [Optical water-level test](spring_2026_ID/findings/wl_method_test_2026-09-14/README.md) | A hue-based method passed nearly every clip in a local test. Passing the signal-to-noise gate does not make a level correct. |
 
+<p>
+  <img src="images/camera-view-day.jpg" alt="A daytime frame from the station camera" height="240">
+  <img src="images/camera-view-night.jpg" alt="A night frame from the station camera, infrared and monochrome" height="240">
+</p>
+
+*Day and night frames from the station camera.*
+
 ---
 
 ## Replicating this design
@@ -111,7 +118,7 @@ personnel; common hand tools; any component replaceable in five minutes.
 <p>
   <img src="images/enclosure-interior.jpg" alt="Inside a built enclosure: DIN-rail components and wiring" height="300">
   <img src="images/total-station-survey.jpg" alt="Surveying the reach with a total station" height="300">
-  <img src="images/training-session.jpg" alt="A hydrometeorology training session" height="300">
+  <img src="images/camera-view-calibration-overlay.jpg" alt="A frame from the station camera with surveyed control points and cross-sections drawn over it" height="300">
 </p>
 
 ---
@@ -119,7 +126,7 @@ personnel; common hand tools; any component replaceable in five minutes.
 ## Operating a station
 
 Documentation is written in English and built to PDF in English and Bahasa
-Indonesia: 15 English and 13 Indonesian documents in
+Indonesia: 13 English and 13 Indonesian documents in
 [`spring_2026_ID/docs/pdf/`](spring_2026_ID/docs/pdf/). The Indonesian
 translations are machine-generated, carry a disclaimer, and have not been
 reviewed by a human translator.
