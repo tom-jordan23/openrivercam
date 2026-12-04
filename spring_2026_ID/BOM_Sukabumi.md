@@ -8,6 +8,12 @@
 **Date:** January 9, 2026
 **Budget Target:** <$1,500 USD (half of $3,000 total for both sites)
 
+> **Note on this version.** This is the January 2026 plan. In service, the USB
+> flash drive listed below caused a boot fault and was removed, and the
+> operating system and video then ran from the SD card. See R25 and R37 in
+> [`docs/RECOMMENDATIONS.md`](docs/RECOMMENDATIONS.md). The cost total excludes
+> the solar panel, charge controller and battery, which were already installed.
+
 ---
 
 ## Design Approach

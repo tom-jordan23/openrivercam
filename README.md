@@ -16,6 +16,10 @@ documentation in English and Bahasa Indonesia, and what we found in the field,
 including what did not work. It was a research project, and we offer it as a
 record to build on.
 
+Partners: **PMI** (Palang Merah Indonesia, the Indonesian Red Cross), **IPB**
+(Bogor Agricultural University) and **BHLK** (a hydrology partner institution).
+Abbreviations and technical terms are explained in the [glossary](GLOSSARY.md).
+
 **This is not the OpenRiverCam software.** The measurement software is
 [ORC](https://github.com/localdevices/ORC) and its Raspberry Pi operating system
 [ORC-OS](https://github.com/localdevices/ORC-OS), developed and maintained by
@@ -36,7 +40,7 @@ four steps.
 |---|---|---|
 | **1. What is it?** | What does this do, and what did you build? | This page |
 | **2. Would it suit us?** | Is a station like this suitable for our sites, staff and budget? | [**SUITABILITY.md**](SUITABILITY.md), written from our experience only, with each limitation attributed to our station, the ORC software, or the method |
-| **3. What did you learn?** | What went wrong, and what would you change? | [Findings](spring_2026_ID/findings/README.md) and [recommendations R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
+| **3. What did you learn?** | What went wrong, and what would you change? | [Findings](spring_2026_ID/findings/README.md) and [numbered recommendations, R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
 | **4. How would we build or run one?** | Parts, cost, assembly, operation | [Documentation index](spring_2026_ID/docs/README.md), the [bills of materials](#replicating-this-design), and the [operator guide](spring_2026_ID/docs/OPERATOR_GUIDE.md) |
 
 Unfamiliar terms are in the [glossary](GLOSSARY.md).
@@ -50,7 +54,7 @@ Unfamiliar terms are in the [glossary](GLOSSARY.md).
 
 | Site | State |
 |------|-------|
-| **Sukabumi** | **Deployed and operating.** Solar powered, 30-minute duty cycle. Calibrated from an **IPB total-station survey**: camera config `Fit 6`, applied 2026-06-11, **0.037 m RMSE** against a 5 cm target. The station sends sensor data and video to a LiveORC server. Availability and video upload are still being improved. The station will continue to operate after the grant period. |
+| **Sukabumi** | **Deployed and operating.** Solar powered, waking every 30 minutes. Calibrated from an **IPB total-station survey**, applied 2026-06-11, with a camera-fit error (RMSE) of **0.037 m** against the project's 5 cm target. The station sends sensor data and video to a LiveORC server, the ORC data server. Availability and video upload are still being improved. The station will continue to operate after the grant period. |
 | **Jakarta** | **Built, not deployed.** Permission for the intended site was not obtained during the trip. The station is complete and software-ready and is held at Wisma PMI in Jakarta. It is offered as a **study and test unit** for IPB or BHLK, not for operational service, because it carries the design we now recommend changing. |
 
 The RMSE describes the camera calibration. It is not the accuracy of a
@@ -62,10 +66,11 @@ data. The station measures. Alerting and response are separate work.
 
 ## What we found
 
-The [`findings/`](spring_2026_ID/findings/README.md) folder holds ten write-ups
-from the deployed station, each readable without prior context. Each is labeled
-by the part of the system it concerns. Two are defects in upstream software
-rather than in our own work.
+The [`findings/`](spring_2026_ID/findings/README.md) folder holds eleven
+documents from the deployed station, each readable without prior context. Each
+is labeled by the part of the system it concerns. Two concern the behavior of
+upstream software at the versions we tested. The table shows five of the
+eleven.
 
 | Finding | What it establishes |
 |---|---|
@@ -94,7 +99,7 @@ IPB and BHLK is in preparation.
 
 | Material | Path |
 |---|---|
-| Bills of materials, costed. About USD 1,340 in materials for the solar station. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
+| Bills of materials, costed. About USD 1,340 in materials for the Sukabumi enclosure and electronics. This excludes the solar panel, charge controller and battery, which were already installed at the site. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
 | Assembly guides: full build and commissioning, English and Indonesian | [`ASSEMBLY_SUKABUMI.md`](spring_2026_ID/docs/ASSEMBLY_SUKABUMI.md) · [`ASSEMBLY_JAKARTA.md`](spring_2026_ID/docs/ASSEMBLY_JAKARTA.md) |
 | Wiring: power distribution, GPIO, relay | [`WIRING_SUKABUMI.md`](spring_2026_ID/docs/WIRING_SUKABUMI.md) · [`WIRING_JAKARTA.md`](spring_2026_ID/docs/WIRING_JAKARTA.md) · [`diagrams/`](spring_2026_ID/diagrams/) |
 | Survey procedures | [`survey/`](survey/) · [`Sukabumi_survey_salvage_methodology.md`](survey/Sukabumi_survey_salvage_methodology.md) |
@@ -154,6 +159,11 @@ spring_2026_ID/           The 2026 deployment: the bulk of the work
 └── LESSONS_LEARNED.md    Trip retrospective
 
 survey/                   RTK and total-station procedures, auto-fit pipeline
+```
+
+You can skip these on a first read. They are working or earlier material:
+
+```
 whitepaper/               Working drafts of a paper on partnership lessons
 internal/                 Working records: task lists, issue log, plans
 rc-box/                   Earlier hardware platform specification and research

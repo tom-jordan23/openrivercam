@@ -2,7 +2,7 @@
 
 Photographs from the Indonesia deployment, April to August 2026.
 
-**Credit:** AmCross / PMI OpenRiverCam Team.
+**Credit:** AmCross / PMI OpenRiverCam Team. (AmCross is the American Red Cross.)
 
 The photographs are not covered by the Apache-2.0 license that applies to the
 rest of this repository. Please ask before reusing them outside this

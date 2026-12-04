@@ -7,8 +7,7 @@ experience can tell them.
 **Scope.** It describes only what we saw at two stations in Indonesia in 2026,
 one deployed and one built and held for testing. It is not a general
 assessment of the OpenRiverCam software or of the measurement method. This was
-a research project, run by people who were also working on other programs. We
-cover the technology only. Questions of hydrology, law, privacy and
+a research project. We cover the technology only. Questions of hydrology, law, privacy and
 humanitarian decision-making belong to you and your partners.
 
 **Reading the labels.** Every limitation below carries one label, so that a
@@ -31,7 +30,9 @@ Where an item has more than one cause, it appears once per cause.
 **Built.** A station with a sealed PoE camera, a Raspberry Pi 5 running ORC-OS,
 a power-management board, and a cellular modem, sending video and
 measurements to a LiveORC server. The Sukabumi station is solar powered and
-wakes every 30 minutes. Materials cost about USD 1,340 for the solar station
+wakes every 30 minutes. Materials cost about USD 1,340 for the enclosure and
+electronics. This excludes the solar panel, charge controller and battery,
+which were already installed at the site
 ([bill of materials](spring_2026_ID/BOM_Sukabumi.md)).
 
 **Shown.**
@@ -128,9 +129,8 @@ use them.
 
 ## What to plan for
 
-These are things that we would put in a plan before building. They are not
-criticisms of anyone. Several were learned because someone did the work that
-made them visible.
+These are things that we would put in a plan before building. Several of them
+were learned only because someone did the work that made them visible.
 
 - **Confirm site access in writing before building for that site** (R17).
 - **Budget for the survey as skilled work,** with an independent check of a
