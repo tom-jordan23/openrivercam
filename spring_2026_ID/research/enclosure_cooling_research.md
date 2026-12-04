@@ -1371,7 +1371,7 @@ This solution provides robust, reliable thermal management for tropical deployme
 
 **Document Metadata:**
 - **File:** enclosure_cooling_research.md
-- **Location:** /home/tjordan/code/git/openrivercam/spring_2026_ID/research/
+- **Location:** spring_2026_ID/research/
 - **Date:** 2026-01-08
 - **Version:** 1.0
 - **Author:** Research compiled by Claude Code (Anthropic)

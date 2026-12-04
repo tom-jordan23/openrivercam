@@ -36,10 +36,10 @@
 #   Before pass 1, pass 0 reads the header and skips the rest unless the
 #   re-arm is due (see WHY NOT EVERY BOOT).
 #
-# Config: /home/tjordan/code/git/openrivercam/spring_2026_ID/pi/tests/rearm_harness/run/conf (SCHEDULE_SCRIPT; empty disables;
+# Config: <harness directory>/run/conf (SCHEDULE_SCRIPT; empty disables;
 #         REARM_INTERVAL_H, default 23)
-# Log:    journal (tag orc-wp5-rearm) and /home/tjordan/code/git/openrivercam/spring_2026_ID/pi/tests/rearm_harness/run/last
-# State:  /home/tjordan/code/git/openrivercam/spring_2026_ID/pi/tests/rearm_harness/run/state/stamp (epoch of the last successful re-arm,
+# Log:    journal (tag orc-wp5-rearm) and <harness directory>/run/last
+# State:  <harness directory>/run/state/stamp (epoch of the last successful re-arm,
 #         by the Witty Pi's RTC)
 #
 # CLOCK
@@ -53,10 +53,11 @@
 
 set -u
 
-CONF="/home/tjordan/code/git/openrivercam/spring_2026_ID/pi/tests/rearm_harness/run/conf"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CONF="$HERE/run/conf"
 TAG="orc-wp5-rearm"
-LAST="/home/tjordan/code/git/openrivercam/spring_2026_ID/pi/tests/rearm_harness/run/last"
-STAMP="/home/tjordan/code/git/openrivercam/spring_2026_ID/pi/tests/rearm_harness/run/state/stamp"
+LAST="$HERE/run/last"
+STAMP="$HERE/run/state/stamp"
 EXPECTED_VERSION="5.0.0"
 
 mkdir -p "$(dirname "$LAST")"

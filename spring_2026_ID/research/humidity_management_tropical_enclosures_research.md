@@ -907,4 +907,4 @@ If adding 90-220 Wh/day heating load is unacceptable (e.g., solar budget too tig
 
 **Document Version:** 1.0
 **Research Completed:** January 8, 2026
-**Next Steps:** Review recommendations with stakeholder (tjordan), procure components for lab testing, validate power budget impact on Sukabumi solar system.
+**Next Steps:** Review recommendations with stakeholder (the project lead), procure components for lab testing, validate power budget impact on Sukabumi solar system.

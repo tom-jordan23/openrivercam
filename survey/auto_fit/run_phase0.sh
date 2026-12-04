@@ -3,13 +3,13 @@
 # to click each GCP on the pinned calibration frame.
 #
 # Run from any directory:
-#   bash /Users/tjordan/code/git/openrivercam/survey/auto_fit/run_phase0.sh
+#   bash survey/auto_fit/run_phase0.sh
 # or from the repo root:
 #   bash survey/auto_fit/run_phase0.sh
 
 set -euo pipefail
 
-REPO_ROOT="/Users/tjordan/code/git/openrivercam"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 cd "$REPO_ROOT"
 
 # shellcheck disable=SC1091

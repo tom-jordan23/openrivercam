@@ -32,7 +32,7 @@ echo "    wwan0 v6: $(ip -6 -o addr show wwan0 2>/dev/null | awk '{print $4}' | 
 echo "    interfaces that look like a CLAT:"
 ip -o link show 2>/dev/null | awk '{print $2}' | grep -iE "clat|xlat|464" | sed 's/^/      /' || true
 echo "    route to the server's IPv4 literal (which interface carries it):"
-ip route get 34.203.227.187 2>&1 | head -2 | sed 's/^/      /'
+ip route get "${SERVER_IP:-$(getent ahostsv4 "$H" | awk 'NR==1{print $1}')}" 2>&1 | head -2 | sed 's/^/      /'
 
 # ---------------------------------------------------------------------------
 # Phase 1 — items B and C in one measurement.

@@ -12,9 +12,13 @@ cross-section, the surface velocity vectors, the water level and the discharge o
 a frame from the station camera. This clip is from Sukabumi, 14 July 2026. The
 values are station output and have not been checked against an independent
 measurement. Image: AmCross / PMI OpenRiverCam Team; overlay drawn by ORC.
-In the text at top right, h_a is the water level in meters, v_surf is the surface
-velocity, the bar over v is the mean velocity, and Q is the discharge. The colored
-arrows show velocity in meters per second, as in the legend at left.*
+In the text at top right, h_a is the height of the water surface above the survey
+reference level, in meters (a level such as 614.80 m is an elevation, not a depth),
+v_surf is the surface velocity, the bar over v is the mean velocity, and Q is the
+discharge in cubic meters per second. A minus sign on a velocity depends on the
+direction the cross-section is drawn in. The percentage after Q is the share of the
+cross-section where the software could measure a velocity. The colored arrows show
+velocity in meters per second, as in the legend at left.*
 
 <p>
   <img src="spring_2026_ID/docs/figures/explainer_how_it_works.svg" alt="Three steps: a camera on a pole records a short video of the river surface; software follows patterns on the surface to find how fast it moves; surface speed and the shape of the channel give the discharge, which is sent to a server and website" width="100%">
@@ -59,7 +63,7 @@ four steps.
 | **1. What is it?** | What does this do, and what did you build? | This page |
 | **2. Is it the right approach for us?** | Would a station like this meet our needs, with our sites, staff and budget? | [**SUITABILITY.md**](SUITABILITY.md): a short guide in plain language, based only on our experience |
 | **3. What did you learn?** | What went wrong, and what would you change? | For technical staff: [limitations and what to plan for](LIMITATIONS.md), the [findings](spring_2026_ID/findings/README.md), the [trip retrospective](spring_2026_ID/LESSONS_LEARNED.md), and the [numbered recommendations, R1 to R37](spring_2026_ID/docs/RECOMMENDATIONS.md) |
-| **4. How would we build or run one?** | Parts, cost, assembly, operation | [Documentation index](spring_2026_ID/docs/README.md), the [bills of materials](#replicating-this-design), and the [operator guide](spring_2026_ID/docs/OPERATOR_GUIDE.md) |
+| **4. How would we build or run one?** | Parts, cost, assembly, operation (the bills of materials are examples, not a shopping list) | [Documentation index](spring_2026_ID/docs/README.md), the [bills of materials](#replicating-this-design), and the [operator guide](spring_2026_ID/docs/OPERATOR_GUIDE.md) |
 
 Unfamiliar terms are in the [glossary](GLOSSARY.md).
 
@@ -93,8 +97,9 @@ often failed in daylight at our site, so we recommend a separate water-level
 reference (a staff gauge or a sensor) next to the camera.
 
 **What skills and effort does it need?**
-- **Building** needs no soldering or custom parts, by design. Parts are common
-  and replaceable.
+- **Building** is designed to need no custom parts and almost no soldering: screw
+  terminals, plugs and headers throughout, with one small exception, a button
+  lead on the Sukabumi build. Parts are common and replaceable.
 - **The site survey is the skilled step.** It needs a survey partner, such as a
   university, and we estimate about USD 300 to 950 per site if contracted. Our
   first two attempts with satellite positioning were not accurate enough at this
@@ -147,20 +152,21 @@ rather than assembled from separate boards (R37).
 
 | Material | Path |
 |---|---|
-| Bills of materials, costed. About USD 1,340 for the Sukabumi enclosure and electronics, which excludes the solar panel, charge controller and battery already installed at the site. About USD 1,333 for the Jakarta mains-powered station (USD 1,077 ordered abroad plus about USD 256 bought locally), which includes a new pole, grounding and a UPS. A spares kit for the PMI office is about USD 1,477 ([`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md)). These are bill-of-materials totals, not audited spend. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
+| Bills of materials, costed. These are examples from our two builds, with prices from our own purchases, and are not a shopping list for your site. About USD 1,340 for the Sukabumi enclosure and electronics, which excludes the solar panel, charge controller and battery already installed at the site. About USD 1,333 for the Jakarta mains-powered station (USD 1,077 ordered abroad plus about USD 256 bought locally), which includes a new pole, grounding and a UPS. A spares kit for the PMI office is about USD 1,477 ([`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md)). These are bill-of-materials totals, not audited spend. | [`BOM_Sukabumi.md`](spring_2026_ID/BOM_Sukabumi.md) · [`BOM_Jakarta.md`](spring_2026_ID/BOM_Jakarta.md) · [`BOM_Spares.md`](spring_2026_ID/BOM_Spares.md) |
 | Assembly guides: full build and commissioning, English and Indonesian | [`ASSEMBLY_SUKABUMI.md`](spring_2026_ID/docs/ASSEMBLY_SUKABUMI.md) · [`ASSEMBLY_JAKARTA.md`](spring_2026_ID/docs/ASSEMBLY_JAKARTA.md) |
 | Wiring: power distribution, GPIO, relay | [`WIRING_SUKABUMI.md`](spring_2026_ID/docs/WIRING_SUKABUMI.md) · [`WIRING_JAKARTA.md`](spring_2026_ID/docs/WIRING_JAKARTA.md) · diagrams for [Sukabumi](spring_2026_ID/diagrams/sukabumi/README.md) and [Jakarta](spring_2026_ID/diagrams/jakarta/README.md) |
 | Survey procedures | [`survey/`](survey/) · [`Sukabumi_survey_salvage_methodology.md`](survey/Sukabumi_survey_salvage_methodology.md) |
 | Component research: 37 documents on cameras, power, enclosures, humidity, cellular | [`spring_2026_ID/research/`](spring_2026_ID/research/) · [`rc-box/research/`](rc-box/research/) (research for the earlier platform) |
 
-**Design constraints**, held throughout and recommended for retention: commodity
-multi-source parts only; no soldering or custom PCBs; assembly by non-specialist
-personnel; common hand tools; any component replaceable in five minutes.
+**Design constraints**, which we aimed for throughout and recommend keeping:
+commodity multi-source parts only; no soldering or custom PCBs; assembly by
+non-specialist personnel; common hand tools; any component replaceable in five
+minutes. We have not timed a part replacement in the field.
 
 <p>
   <img src="images/enclosure-interior.jpg" alt="Inside a built enclosure: DIN-rail components and wiring" height="300">
   <img src="images/total-station-survey.jpg" alt="Surveying the reach with a total station" height="300">
-  <img src="images/camera-view-calibration-overlay.jpg" alt="A frame from the station camera with surveyed control points and cross-sections drawn over it" height="300">
+  <img src="images/camera-view-control-points.jpg" alt="The station camera view of the channel, with numbered control points marked on the banks and walls" height="300">
 </p>
 
 ---
@@ -243,9 +249,13 @@ credited to AmCross / PMI OpenRiverCam Team. See [NOTICE](NOTICE).
 ## Questions and contributions
 
 This repository is maintained, and we welcome questions, corrections and
-reports of your own experience. Open an
-[issue](https://github.com/tom-jordan23/openrivercam/issues) or a pull request.
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+reports of your own experience.
+
+- **To contact the team:** open an
+  [issue](https://github.com/tom-jordan23/openrivercam/issues) on GitHub. A free
+  GitHub account is needed. If you work with the American Red Cross or PMI, you
+  can also ask your contact there to introduce you.
+- **To contribute:** open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Related projects
 

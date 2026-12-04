@@ -1,6 +1,6 @@
 set -u
 H=openrivercam.endlessprojects.info
-IP=34.203.227.187
+IP="${SERVER_IP:-$(getent ahostsv4 "$H" | awk 'NR==1{print $1}')}"
 echo "=== date ==="; date -u
 echo "uptime at grab: $(cut -d' ' -f1 /proc/uptime)s"
 

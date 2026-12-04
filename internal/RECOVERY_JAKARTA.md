@@ -55,7 +55,7 @@ Tailscale if available):
 ```bash
 ssh pi@orc-jakarta.local
 # or
-ssh pi@100.84.178.72    # Tailscale IP
+ssh pi@[Jakarta tailnet address]    # Tailscale IP
 ```
 
 Run the preflight check:
@@ -86,7 +86,7 @@ image from Hessel:
    ```
 5. Set camera credentials:
    ```bash
-   echo 'BASE_PASSWD=<ask tjordan for password>' > ~/.orc_deploy_jakarta
+   echo 'BASE_PASSWD=<ask the project lead for the password>' > ~/.orc_deploy_jakarta
    ```
 6. Apply the UAS fix (if not already in the image):
    ```bash
@@ -126,6 +126,6 @@ camtool.py --password '<camera-password>' push jakarta-cam1
 
 ## Support
 
-- **tjordan** — station builder, remote support
+- **Project lead** — station builder, remote support
 - **Hessel** — ORC-OS software
 - Repo: this USB drive or the remote git origin

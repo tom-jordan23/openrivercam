@@ -919,4 +919,4 @@ Replace standard bulkhead connectors with professional IP67-rated versions.
 
 **Report Compiled By:** Claude Sonnet 4.5 (comprehensive-researcher agent)
 **Date:** January 30, 2026
-**File:** `/home/tjordan/code/git/openrivercam/spring_2026_ID/research/lte_antenna_weatherproof_research.md`
+**File:** `spring_2026_ID/research/lte_antenna_weatherproof_research.md`

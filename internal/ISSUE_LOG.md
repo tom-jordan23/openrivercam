@@ -1159,7 +1159,7 @@ track record. Checked:
 - **The probe is sound.** `port_open()` returns OPEN against three endpoints
   known to be listening, including port 22 on two of them
   (`openrivercam.endlessprojects.info:9443`, `github.com:22`, `127.0.0.1:22`).
-  MagicDNS resolves `orc-sukabumi` to 100.64.12.52 correctly.
+  MagicDNS resolves `orc-sukabumi` to [station tailnet address] correctly.
 - **The station is not pingable either.** ICMP `ping -c 3` returns 100% packet
   loss and `tailscale ping` gets no reply at all.
 
@@ -2403,7 +2403,7 @@ It does mean the backlog itself is not a daytime-only artefact.
 `--ipv4` because Telkomsel runs NAT64 and large responses fragment into a black
 hole; ORC-OS forces nothing, which would have explained the sensor/video
 asymmetry. It does not apply. On the station, `getent ahosts` and Python's
-`getaddrinfo` both return only `34.203.227.187`; curl with default selection,
+`getaddrinfo` both return only `[server IPv4]`; curl with default selection,
 with `--ipv4`, and against :8443 without the flag all take the same IPv4 path
 with identical timings. `wwan0` does carry a global IPv6, but the carrier is not
 synthesising AAAA for this host. Cost of the test: about 10 KB.
@@ -2948,7 +2948,7 @@ offline videos (0.549 GiB, all `FAILED`) first, then early July.
 | Field | Value |
 |-------|-------|
 | **Date opened** | 2026-10-28 |
-| **Site** | LiveORC server (AWS us-east-1, instance `ip-172-31-90-132`, 34.203.227.187) |
+| **Site** | LiveORC server (AWS us-east-1, instance `[instance private name]`, [server IPv4]) |
 | **Risk** | Service availability; station uploads; Grafana |
 | **Impact** | High while it lasted (web app, Grafana and the station's sensor uploads all unreachable) |
 | **Status** | OPEN — service restored 2026-10-28 15:40 UTC; InfoSec's reason and any standing agreement on the ports are not yet confirmed |
@@ -2980,7 +2980,7 @@ individual's identity is in the CloudTrail events and is not recorded here).
   `orc-sensor-upload`, `rabbitmq`, `db`); ports 80, 443 and 9443 listening on all
   interfaces; `curl localhost` returned 302 (LiveORC) and 200 (Grafana
   `/api/health`); root disk 27% used; host uptime 63 days; public IP still
-  34.203.227.187.
+  [server IPv4].
 - `tcpdump` on the host, filtered to SYN packets from the workstation, captured
   nothing while the workstation ran connection attempts to 443 and 9443. The
   packets never reached the instance, so the block was in AWS (security group),

@@ -54,10 +54,10 @@ reads Apache ORC files — do not install that one.
     source .venv/bin/activate
     pip install pyopenrivercam opencv-python matplotlib requests
 
-Or use the pyorc source checkout at /Users/tjordan/code/git/pyorc with its
+Or use the pyorc source checkout at path/to/pyorc with its
 environment.yml:
 
-    conda env create -f /Users/tjordan/code/git/pyorc/environment.yml
+    conda env create -f path/to/pyorc/environment.yml
     conda activate pyorc
 """
 from __future__ import annotations

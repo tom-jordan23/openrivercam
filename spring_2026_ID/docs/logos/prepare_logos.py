@@ -12,14 +12,14 @@ altered in shape — only background removal and cropping.
 """
 
 import sys
+import os
 from pathlib import Path
 
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 DOWNLOADS = Path.home() / "Downloads"
-TEMPLATE = Path("/home/tjordan/code/templates/AmCross/English PowerPoint "
-                "Templates/502201-04 Red Cross Classic Template FINAL.pptx")
+TEMPLATE = Path(os.environ.get("REDCROSS_PPTX_TEMPLATE", "Red Cross Classic Template.pptx"))
 
 
 def trim(im, threshold=250):
@@ -67,11 +67,11 @@ def arc_from_template():
 
 SOURCES = [
     ("pmi.png",     lambda: Image.open(DOWNLOADS / "pmi.png"),  trim,
-     "supplied by tjordan"),
+     "supplied by the project lead"),
     ("ipb.png",     lambda: Image.open(DOWNLOADS / "ipb.png"),  trim,
-     "supplied by tjordan"),
+     "supplied by the project lead"),
     ("bhlk.png",    lambda: Image.open(DOWNLOADS / "bhlk.jpeg"), circular_alpha,
-     "supplied by tjordan; circular mark on a black square, cropped to the circle"),
+     "supplied by the project lead; circular mark on a black square, cropped to the circle"),
     ("amcross.png", arc_from_template,                          trim,
      "ppt/media/image1.png from the Red Cross Classic template"),
 ]

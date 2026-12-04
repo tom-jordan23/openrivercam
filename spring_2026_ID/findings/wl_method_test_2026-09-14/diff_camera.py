@@ -3,11 +3,12 @@ against the repo's copies (test A).
 
 Usage: python3 diff_camera.py <grab output .txt>
 """
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
 
-REPO = "/home/tjordan/code/git/openrivercam/spring_2026_ID/camera"
+REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "camera")
 text = open(sys.argv[1], errors="replace").read()
 
 

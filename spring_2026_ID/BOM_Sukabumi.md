@@ -601,7 +601,7 @@ Deployment is successful when:
 
 | Date | Version | Changes | Author |
 |------|---------|---------|--------|
-| 2026-04-05 | 2.6 | Samsung FIT Plus USB drive removed (UAS boot storm, known_issues.md #1); captures on SD card rootfs. Power target corrected from <50 to <120 Wh/day per ISS-001. Circuit diagram updated for Witty Pi 5 RTC and USB removal. | tjordan + Claude (Opus 4.6) |
+| 2026-04-05 | 2.6 | Samsung FIT Plus USB drive removed (UAS boot storm, known_issues.md #1); captures on SD card rootfs. Power target corrected from <50 to <120 Wh/day per ISS-001. Circuit diagram updated for Witty Pi 5 RTC and USB removal. | the project lead + Claude (Opus 4.6) |
 | 2026-04-01 | 2.5 | Replaced 3x IP67 panel-mount LEDs (Red/Yellow/Green) + resistors + relay channels with single WS2812B NeoPixel on GPIO 18 (5V Pi rail). Saves $19.60, frees relay channels, config-driven via `/etc/orc/led-status.yaml`. See `docs/LED_STATUS_SPEC.md` | Claude (Opus 4.6) |
 | 2026-01-30 | 2.4 | Replaced DFRobot SEN0575 tipping bucket rain gauge with Hydreon RG-15 solid-state optical rain gauge ($99 vs $48) — no moving parts, self-cleaning, RS232 3.3V TTL direct to Pi UART, ±10% accuracy; removed mount bracket and cable (built-in mounting, powered from 12V system) | Claude (Opus 4.5) |
 | 2026-01-30 | 2.3 | Replaced M.2 SATA SSD + USB enclosure with Samsung FIT Plus 256GB USB flash drive — IP67, smaller, cheaper ($25 vs $65), no mounting needed | Claude (Opus 4.5) |

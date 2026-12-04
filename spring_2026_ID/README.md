@@ -6,9 +6,9 @@ with Witty Pi 5 HAT+ power management.
 
 **Organizations:** American Red Cross / Palang Merah Indonesia (PMI)
 
-## Station Status (as of 2026-09-03)
+## Station status (snapshot of 2026-09-03)
 
-> The table below was last updated on 2026-09-03. For the current summary, see the [main README](../README.md#status).
+> This is a snapshot and has not been refreshed since 2026-09-03. For the current summary, see the [main README](../README.md#status).
 
 | Site | Power | Camera | Compute Stack | Status |
 |------|-------|--------|---------------|--------|
@@ -35,7 +35,7 @@ it was before travel.
 | Document | Description | PDF |
 |----------|-------------|-----|
 | [Operator Guide](docs/OPERATOR_GUIDE.md) | Day-to-day operation, LED status, maintenance, troubleshooting | [EN](docs/pdf/OPERATOR_GUIDE.pdf) / [ID](docs/pdf/id/OPERATOR_GUIDE.id.pdf) |
-| [Field Survey Guide](docs/FIELD_SURVEY_GUIDE.md) | RTK survey checklist for camera calibration | [EN](docs/pdf/FIELD_SURVEY_GUIDE.pdf) / [ID](docs/pdf/id/FIELD_SURVEY_GUIDE.id.pdf) |
+| [Field Survey Guide](docs/FIELD_SURVEY_GUIDE.md) | Survey checklist for camera calibration (written for RTK; the deliverables apply to any survey method) | [EN](docs/pdf/FIELD_SURVEY_GUIDE.pdf) / [ID](docs/pdf/id/FIELD_SURVEY_GUIDE.id.pdf) |
 | [Troubleshooting](docs/TROUBLESHOOTING.md) | Diagnostic flowcharts and command reference | [EN](docs/pdf/TROUBLESHOOTING.pdf) / [ID](docs/pdf/id/TROUBLESHOOTING.id.pdf) |
 | [LED Status Spec](docs/LED_STATUS_SPEC.md) | LED color/pattern meanings | [EN](docs/pdf/LED_STATUS_SPEC.pdf) / [ID](docs/pdf/id/LED_STATUS_SPEC.id.pdf) |
 
@@ -63,8 +63,8 @@ it was before travel.
 
 | Path | Description |
 |------|-------------|
-| [BOM_Sukabumi.md](BOM_Sukabumi.md) | Full BOM with pricing — solar site |
-| [BOM_Jakarta.md](BOM_Jakarta.md) | Full BOM with pricing — AC power site |
+| [BOM_Sukabumi.md](BOM_Sukabumi.md) | Example BOM with pricing, solar site (from our own purchases; not a shopping list) |
+| [BOM_Jakarta.md](BOM_Jakarta.md) | Example BOM with pricing, AC power site |
 | [BOM_Spares.md](BOM_Spares.md) | Spare parts inventory for PMI field office |
 
 ### Software and Configuration

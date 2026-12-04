@@ -37,7 +37,7 @@ The plain-language version of these questions is in [SUITABILITY.md](SUITABILITY
 | Is the site allowed? | The Jakarta station was built for a site whose permission was expected but was not given in time. | Planning | R17 |
 | Do you have mains power? | Solar with a duty cycle works, but it adds startup time at every wake and several ways to fail. | Our station | R11 |
 | Is there cellular coverage, and a data plan you can keep funded? | The link was slow, and about half of the failed video uploads we examined ended in a connection reset. | Link | [Findings](spring_2026_ID/findings/README.md) |
-| Who can climb the pole, survey the site and reach the server? | The build needs no soldering. The survey and the server need skills and capacity that our partners IPB and BHLK provided or offered. | Planning | R2, R29 |
+| Who can climb the pole, survey the site and reach the server? | The build needs no specialist skills. The survey and the server need skills and capacity that our partners IPB and BHLK provided or offered. | Planning | R2, R29 |
 
 ## Limitations we saw
 
@@ -91,7 +91,9 @@ use them.
 </p>
 
 *Optical water-level detection on 200 captures at Sukabumi, 8 to 14 July 2026.
-Half were accepted and half were rejected. All rejections were in daylight.*
+We chose a sample of 100 accepted and 100 rejected captures so the two groups
+could be compared. The sample does not show how often rejection happens. All
+rejections were in daylight.*
 
 ### Method
 

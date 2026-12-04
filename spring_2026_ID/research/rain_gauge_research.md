@@ -779,7 +779,7 @@ rain_sensor.when_activated = log_rainfall
 **Research Conducted:** January 9, 2026
 **Researcher:** Claude (Anthropic)
 **Project:** OpenRiverCam - Indonesia River Monitoring Station
-**File Location:** `/home/tjordan/code/git/openrivercam/spring_2026_ID/research/rain_gauge_research.md`
+**File Location:** `spring_2026_ID/research/rain_gauge_research.md`
 
 ---
 

@@ -540,4 +540,4 @@ Check these options to avoid import duties and shipping costs:
 
 **Report Compiled By:** Claude Sonnet 4.5 (comprehensive-researcher agent)
 **Date:** January 28, 2026
-**File:** `/home/tjordan/code/git/openrivercam/spring_2026_ID/research/aluminum_enclosure_research.md`
+**File:** `spring_2026_ID/research/aluminum_enclosure_research.md`

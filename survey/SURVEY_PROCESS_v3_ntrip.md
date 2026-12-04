@@ -811,18 +811,18 @@ If you don't have your own RTK GNSS equipment, several companies in the Jakarta 
 | **Indosurta Group** | 021-5315-8019 / [mobile number removed] | info@indosurta.co.id | BSD City, Tangerang Selatan | GPS RTK, total station |
 | **Dinar Geoinstrument** | [mobile number removed] / [mobile number removed] | marketing@dinargeo.co.id | Pondok Kelapa, Jakarta Timur | GPS RTK, total station, theodolite |
 | **CV. AMS** | [mobile number removed] (Susep) | admin@akurasimisisurvey.co.id | Jl. Salman 103, Kebon Jeruk, Jakarta Barat | GPS RTK, total station, theodolite |
-| **Trans Survey** | 021-22544580 / [mobile number removed] | transsurvey1@gmail.com | Jl. Joglo Raya 27A, Jakarta Barat | GPS RTK, total station |
-| **Sewatotalstation.com** | [mobile number removed] (Indra) / [mobile number removed] | indonesiasurvey@yahoo.com | Petukangan Utara, Jakarta Selatan | GPS RTK, total station (**Leica brand stocked**) |
+| **Trans Survey** | 021-22544580 / [mobile number removed] | (email removed) | Jl. Joglo Raya 27A, Jakarta Barat | GPS RTK, total station |
+| **Sewatotalstation.com** | [mobile number removed] (Indra) / [mobile number removed] | (email removed) | Petukangan Utara, Jakarta Selatan | GPS RTK, total station (**Leica brand stocked**) |
 | **PT Duta Basis Dataprima** | 021-22703696 | dutabasis@dutabasis.com | Jl. RC Veteran Raya 1, Bintaro, Jakarta Selatan | Leica 3D scanners, high-end survey equipment |
-| **Duta Survey (Jakarta branch)** | 021-26964517 / [mobile number removed] | alatsurveytopcon@yahoo.com | Jl. Al-Fajri 14AH, Pasar Minggu, Jakarta Selatan | GPS RTK, total station |
+| **Duta Survey (Jakarta branch)** | 021-26964517 / [mobile number removed] | (email removed) | Jl. Al-Fajri 14AH, Pasar Minggu, Jakarta Selatan | GPS RTK, total station |
 
 ### Companies Serving Jakarta from Nearby Cities
 
 | Company | Phone / WhatsApp | Email | Base | Equipment |
 |---------|-----------------|-------|------|-----------|
-| **CV BNT** | 022-87521608 / [mobile number removed] | bnt.bdg@gmail.com | Bandung (ships to Jakarta) | GPS RTK, total station, drone |
+| **CV BNT** | 022-87521608 / [mobile number removed] | (email removed) | Bandung (ships to Jakarta) | GPS RTK, total station, drone |
 | **CV ADHIJASA** | [mobile number removed] | Visit adhijasa.com | Bandung (delivers to Jakarta) | GPS RTK (Hi-Target, Trimble, Sokkia) |
-| **DND Survey** | 022-5442-0354 / [mobile number removed] | dndsurvey90@gmail.com | Bandung (delivers to Jakarta) | GPS RTK, total station |
+| **DND Survey** | 022-5442-0354 / [mobile number removed] | (email removed) | Bandung (delivers to Jakarta) | GPS RTK, total station |
 | **MSDI** | Via msdi.co.id/contact-us | (website form) | Bali HQ (serves nationally) | Emlid RS2, Trimble R8S, drone LiDAR |
 
 ### Approximate Daily Rental Rates (2025-2026)

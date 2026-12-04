@@ -29,7 +29,7 @@ Deploying OpenRiverCam (ORC) stations in Indonesia. Current site: **Sukabumi reg
 | Scene video | `spring_2026_ID/survey_data/source_data/20260420T034813.mp4` |
 | Charuco calibration video | `spring_2026_ID/survey_data/calibration_a.mp4` *(not yet wired into the script)* |
 | Raw GCP geojson (lon/lat) | `spring_2026_ID/survey_data/sukabumi_survey_adjusted_wl.geojson` |
-| pyorc source (reference only) | `/Users/tjordan/code/git/pyorc/` (missing deps; not the working env) |
+| pyorc source (reference only) | `path/to/pyorc/` (missing deps; not the working env) |
 | pyorc working env | `.venv/lib/python3.12/site-packages/pyorc/` |
 
 ## 4. What to Expect on the First Fit

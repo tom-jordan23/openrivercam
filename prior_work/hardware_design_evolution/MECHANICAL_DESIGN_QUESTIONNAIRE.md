@@ -567,7 +567,7 @@ This document outlines critical design questions that must be answered before fi
 
 ## DOCUMENT CONTROL
 
-**File**: `/Users/tjordan/code/git/openrivercam/rc-box/MECHANICAL_DESIGN_QUESTIONNAIRE.md`
+**File**: `rc-box/MECHANICAL_DESIGN_QUESTIONNAIRE.md`
 
 **Version**: 1.0
 **Date**: 2025-11-28

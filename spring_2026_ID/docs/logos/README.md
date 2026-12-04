@@ -11,9 +11,9 @@ a transparent background. **No mark is redrawn, recoloured or reshaped.**
 
 | File | Source |
 |---|---|
-| `pmi.png` | Supplied by tjordan |
-| `ipb.png` | Supplied by tjordan |
-| `bhlk.png` | Supplied by tjordan — a circular mark on a black square, cropped to the circle |
+| `pmi.png` | Supplied by the project lead |
+| `ipb.png` | Supplied by the project lead |
+| `bhlk.png` | Supplied by the project lead — a circular mark on a black square, cropped to the circle |
 | `amcross.png` | `ppt/media/image1.png` from the Red Cross Classic template |
 
 **Open: BHLK.** The other three are horizontal lockups carrying the organisation's

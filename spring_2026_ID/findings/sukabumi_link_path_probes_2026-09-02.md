@@ -58,12 +58,12 @@ the entry's underlying caution stands even though its conclusion does not.
 ## 3. The station is on NAT64 — the record says otherwise
 
 ```
-route to server: 64:ff9b::22cb:e3bb  dev wwan0
+route to server: 64:ff9b::[server IPv4 as hex]  dev wwan0
 source:          [carrier address]
 ```
 
 `64:ff9b::/96` is the well-known NAT64 prefix (RFC 6052), and the low 32 bits
-`22cb:e3bb` decode to **34.203.227.187** — the server's IPv4 address. The
+`[server IPv4 as hex]` decode to **[server IPv4]** — the server's IPv4 address. The
 station therefore resolves this host through DNS64 and reaches it over IPv6
 through a stateful translator.
 

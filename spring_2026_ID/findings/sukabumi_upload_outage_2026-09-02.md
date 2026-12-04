@@ -205,12 +205,12 @@ could not replace it with a measurement either.
 wwan0 v4: [carrier address]/28       native, CGNAT
 wwan0 v6: [carrier address]/64
 CLAT interfaces: none
-route to 34.203.227.187: via [carrier gateway] dev wwan0
+route to [server IPv4]: via [carrier gateway] dev wwan0
 ```
 
 The station is genuinely dual-stack with a native IPv4 path. DNS64 is real
-(`getent hosts` returns `64:ff9b::22cb:e3bb`), but every connection that
-reported a peer used `34.203.227.187`. The two arms also inverted between
+(`getent hosts` returns `64:ff9b::[server IPv4 as hex]`), but every connection that
+reported a peer used `[server IPv4]`. The two arms also inverted between
 wakes: forced IPv4 failed 3/3 in wake 1 and was the only full-body push in
 wake 2, while the default arm did the reverse. Failures hit both address
 families and swap arms, so **a stateful translator dropping state mid-flow is

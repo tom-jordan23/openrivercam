@@ -164,6 +164,6 @@ bridge101: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
 utun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1280
 	options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>
 	inet6 fe80::989b:c231:9e1c:20de%utun1 prefixlen 64 scopeid 0x1f 
-	inet 100.103.249.19 --> 100.103.249.19 netmask 0xffffffff
+	inet 100.x.x.x --> 100.x.x.x netmask 0xffffffff
 	inet6 fd7a:115c:a1e0::2c01:f914 prefixlen 48 
 	nd6 options=201<PERFORMNUD,DAD>

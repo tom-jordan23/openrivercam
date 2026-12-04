@@ -1443,7 +1443,7 @@ Instead of single 20-30W unit:
 
 ## Document Control
 
-**File:** `/Users/tjordan/code/git/openrivercam/RC-Box_Component_Procurement_Report_2025-12.md`
+**File:** `RC-Box_Component_Procurement_Report_2025-12.md`
 **Created:** December 12, 2025
 **Last Updated:** December 12, 2025
 **Next Review:** January 12, 2026

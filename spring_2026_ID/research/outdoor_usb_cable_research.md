@@ -1546,7 +1546,7 @@ This research was conducted on January 8, 2026, using comprehensive web searches
 **Date:** January 8, 2026
 **Version:** 1.0
 **Application:** OpenRiverCam - Indonesia Spring 2026 Deployment
-**File Location:** /home/tjordan/code/git/openrivercam/spring_2026_ID/research/outdoor_usb_cable_research.md
+**File Location:** spring_2026_ID/research/outdoor_usb_cable_research.md
 
 **Disclaimer:** This research represents findings as of January 8, 2026. Product availability, specifications, and pricing may change. Always verify current specifications with manufacturers before purchase. Installation should follow local electrical codes and safety standards. Consider consultation with licensed electrician for final installation in harsh environment applications.
 

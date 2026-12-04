@@ -17,7 +17,7 @@ can run these steps.
 | | |
 |---|---|
 | Instance | `LiveORC-Server` |
-| Instance id | `i-01d5ccd8c3d4a3858` |
+| Instance id | `[instance id]` |
 | Region / AZ | us-east-1, us-east-1c |
 | You land as | `ssm-user` |
 

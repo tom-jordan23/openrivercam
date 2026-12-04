@@ -159,7 +159,7 @@ I2C address coordination:
 
 ## Documentation References
 
-**Full research:** `/home/tjordan/code/git/openrivercam/witty_pi_5_research.md`
+**Full research:** `witty_pi_5_research.md`
 
 **Source documents:**
 - UUGear Witty Pi 5 Product: https://www.uugear.com/product/witty-pi-5/
@@ -173,7 +173,7 @@ I2C address coordination:
 
 **Question:** Should we proceed with Witty Pi 5 upgrade?
 
-**Approval needed from:** tjordan (stakeholder)
+**Approval needed from:** the project lead (stakeholder)
 
 **Items to decide:**
 - [ ] Accept €14/unit additional cost?

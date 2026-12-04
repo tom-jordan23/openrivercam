@@ -1,7 +1,7 @@
 # LiveORC media volume — incident and migration runbook
 
 **Incident date:** 2026-08-10
-**Instance:** `i-01d5ccd8c3d4a3858` (`LiveORC-Server`, t3.large, us-east-1c)
+**Instance:** `[instance id]` (`LiveORC-Server`, t3.large, us-east-1c)
 
 Moving LiveORC's `MEDIA_ROOT` off the container's ephemeral writable layer
 and onto a dedicated EBS volume, after that layer filled the root disk and
@@ -239,7 +239,7 @@ Every other row is trustworthy; the `manifest.txt` row is not, and cannot be.
 
 Console → EC2 → Volumes → **Create volume**: gp3, **150 GiB**,
 **us-east-1c** (must match the instance; EBS cannot cross AZs), tag
-`Name=liveorc-media`. Then **Attach volume** → `i-01d5ccd8c3d4a3858`,
+`Name=liveorc-media`. Then **Attach volume** → `[instance id]`,
 device `/dev/sdf`.
 
 ### Phase 3 — Format and mount
@@ -288,7 +288,7 @@ the old runbook wrongly assumed already existed.
 #### Result — Phases 3–5 run 2026-08-27
 
 Volume `liveorc-media`, 150 GiB gp3, us-east-1c, attached to
-`i-01d5ccd8c3d4a3858` as `/dev/sdf`, surfacing as `/dev/nvme1n1`.
+`[instance id]` as `/dev/sdf`, surfacing as `/dev/nvme1n1`.
 ext4 UUID **`158ee1aa-a1b6-4146-a6cd-a446955bd6c7`**. `fstab` mounts it by
 `LABEL=liveorc-media`, and `daemon-reload` generated
 `var-lib-liveorc\x2dmedia.mount` — loaded, active, exactly the escaped name

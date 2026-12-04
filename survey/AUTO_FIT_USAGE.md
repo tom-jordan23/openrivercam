@@ -11,7 +11,7 @@ How to run the Sukabumi salvage pipeline end-to-end. For the design rationale se
 The pipeline needs a fixture with an operator's manual pixel clicks for each GCP. This is a ≈30 min, one-time task per dataset.
 
 ```bash
-bash /Users/tjordan/code/git/openrivercam/survey/auto_fit/run_phase0.sh
+bash survey/auto_fit/run_phase0.sh
 ```
 
 That opens a matplotlib window showing frame 0 of the calibration video with each surveyed GCP's ID prompted one at a time. Controls:
@@ -35,7 +35,7 @@ Output lands at `survey/tests/fixtures/sukabumi_gt_clicks_v1.json`. Versioned fi
 Normal salvage run (gate passes, emits a certified CameraConfig):
 
 ```bash
-cd /Users/tjordan/code/git/openrivercam
+cd path/to/openrivercam
 source .venv/bin/activate
 
 python3 survey/orc_auto_fit.py \

@@ -150,7 +150,7 @@ Phase 1.5 (photo pose-prior) is explicitly **not** the critical path — the `--
 ## Commands — ready to run
 
 ```bash
-cd /Users/tjordan/code/git/openrivercam
+cd path/to/openrivercam
 source .venv/bin/activate
 
 # Re-run the full salvage path (deterministic; outputs go to a new

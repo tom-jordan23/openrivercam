@@ -16,8 +16,8 @@ WHY THIS EXISTS ALONGSIDE station_watch.py
 
 Read-only: one anonymous Grafana query per poll, same endpoint as station_gaps.
 """
-import sys, time
-sys.path.insert(0, "/home/tjordan/code/git/openrivercam/spring_2026_ID/liveorc_server/station-health")
+import os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import station_gaps as sg
 from datetime import datetime, timezone
 

@@ -110,3 +110,7 @@ whitepaper/
 
 # Earlier manual draft (kept locally, not part of the public tree)
 manual/
+
+# Local agent configuration and caches (kept locally, not part of the public tree)
+.claude/
+**/.claude/

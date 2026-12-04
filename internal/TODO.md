@@ -245,9 +245,9 @@ purge firing at exactly 5.00 GiB free says GB but does not prove it.
       container; same host, same address. The asymmetry is client config —
       5 s vs 10 s, urllib3 defaults vs `--retry 5`, and `--ipv4` vs nothing.
 - [x] ~~**NAT64/IPv6 tested and killed.**~~ **RETRACTED 2026-09-02 — the station
-      is on NAT64.** `ip route get` returns `64:ff9b::22cb:e3bb dev wwan0` from
+      is on NAT64.** `ip route get` returns `64:ff9b::[server IPv4 as hex] dev wwan0` from
       an IPv6 source; `64:ff9b::/96` is the well-known NAT64 prefix and the low
-      32 bits decode to 34.203.227.187, the server's IPv4. So the default path
+      32 bits decode to [server IPv4], the server's IPv4. So the default path
       is DNS64 + a stateful translator. The earlier test forced `--ipv4` and
       found it no better, which is true and says nothing about which path is
       used by default. **A translator dropping state mid-flow is now the leading
@@ -981,7 +981,7 @@ summary (-0.7 p).
       Open every image before using it.
 - [x] Derive the slide deck; §2, §4, §5 and §9 are the sections that carry over.
       `docs/build_deck.py`, **31 slides on the American Red Cross Classic
-      template** (`/home/tjordan/code/templates/AmCross/English PowerPoint
+      template** (`a local template folder
       Templates/`), which is now the script's default. Content is held in the
       script; `--no-template` builds on a neutral base. The Classic template is
       16:9 at 10 × 5.62 in with a 3.35 in body, roughly half the content height
@@ -2410,7 +2410,7 @@ row has been flipped, and no reprocess has been run.
    "may not help".
 
 3. **The station is on NAT64 — the record said otherwise, and was wrong.**
-   `ip route get` returns `64:ff9b::22cb:e3bb` over wwan0 from an IPv6 source;
+   `ip route get` returns `64:ff9b::[server IPv4 as hex]` over wwan0 from an IPv6 source;
    the low 32 bits decode to the server's IPv4. **A stateful translator dropping
    state mid-flow is now the leading candidate for the 93 resets and disconnects
    no timeout fixes.**
@@ -2877,7 +2877,7 @@ changes, left alone.
   `data/station-forensics/station-watch.log`, so the one continuous record is
   preserved — the hand-run watcher's last line is 14:43:14Z and the unit's
   first is 14:43:34Z, no gap. **Still needs one manual step to survive logout:**
-  `sudo loginctl enable-linger tjordan` (root, interactive).
+  `sudo loginctl enable-linger <user>` (root, interactive).
 - **The long-wake precursor was tested across all 13 outages** — see
   ISS-FIELD-009. Long wakes precede 9/12 usable onsets vs 10% of baseline
   windows (p = 2.7e-07), which is the first quantitative support the energy
@@ -2920,7 +2920,7 @@ to hold.
    question is no longer the recovery but the **trigger** — what stops a
    station that has run 42 flawless days — and the artefact that speaks to it
    is the Witty Pi power-on-reason log, which is what step 3 unlocks.
-5. Run `sudo loginctl enable-linger tjordan` so the watcher survives logout.
+5. Run `sudo loginctl enable-linger <user>` so the watcher survives logout.
 
 **Restarting.** Branch `iss-field-009-wittypi-paired-vi`, working tree clean.
 The watcher is a systemd unit now — `systemctl --user status station-watch` to

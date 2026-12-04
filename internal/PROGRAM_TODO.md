@@ -499,7 +499,7 @@ TODO-208 — an instance that no longer exists is not a disclosure.
 **(c) Hygiene.** `.claude/.claude/agents/` duplicates `.claude/agents/` verbatim
 — 43 tracked files of generic agent definitions unrelated to the project;
 tracked `.pyc` artifacts under `spring_2026_ID/camera/`; absolute
-`/home/tjordan` and `/Users/tjordan` paths in roughly 20 files; and a Claude
+personal home-directory paths in roughly 20 files; and a Claude
 memory file from the Pi committed under `spring_2026_ID/.claude/`.
 
 **No credentials were found.** History was checked; the only `.env`-family files
