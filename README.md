@@ -126,10 +126,10 @@ recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md).
 
 <p>
   <img src="images/camera-view-day.jpg" alt="Station output for a clip in good light: surface velocity vectors, the surveyed cross-section, water level and discharge drawn over a camera frame" height="240">
-  <img src="images/camera-view-night.jpg" alt="Station output for a clip in low light: surface velocity vectors, the surveyed cross-section, water level and discharge drawn over a camera frame" height="240">
+  <img src="images/camera-view-night.jpg" alt="Station output for a clip recorded at night: an infrared monochrome camera frame with the surveyed cross-section and surface velocity vectors drawn over it" height="240">
 </p>
 
-*Station output for two clips at Sukabumi, 13 July 2026: one in good light and one in low light. Velocity vectors are drawn over the camera frame in both. Neither is an infrared night frame, and the values have not been checked against an independent measurement.*
+*Station output for two clips at Sukabumi: one by day (13 July 2026) and one at night (15 July 2026, 00:31 local time, infrared). The vectors are drawn in both, but the night vectors scatter in direction and only 26% of the cross-section is measured, so the night discharge is not reliable. None of the values has been checked against an independent measurement.*
 
 ---
 

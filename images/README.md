@@ -23,7 +23,7 @@ Files are resized for the web and carry no embedded metadata.
 | [`total-station-survey.jpg`](total-station-survey.jpg) | Surveying the reach with a total station |
 | [`total-station-survey-team.jpg`](total-station-survey-team.jpg) | The survey team at the total station, with PMI volunteers |
 | [`camera-view-day.jpg`](camera-view-day.jpg) | Station output for a clip in good light, 13 July 2026: velocity vectors, cross-section, water level and discharge drawn on a camera frame. Not checked against an independent measurement |
-| [`camera-view-night.jpg`](camera-view-night.jpg) | Station output for a clip in low light, 13 July 2026, with 39% of the surface measured. Not an infrared frame, and not checked against an independent measurement |
+| [`camera-view-night.jpg`](camera-view-night.jpg) | Station output for a night clip at Sukabumi, 15 July 2026 00:31 local time, from LiveORC (infrared, monochrome). The vectors scatter in direction, 26% of the cross-section is measured, and the discharge is not reliable at night. Not checked against an independent measurement |
 | [`enclosure-interior.jpg`](enclosure-interior.jpg) | Inside a built enclosure: DIN-rail components and wiring |
 | [`power-supply-and-terminals.jpg`](power-supply-and-terminals.jpg) | A 12 V DIN-rail power supply and terminal blocks |
 | [`assembled-units-on-bench.jpg`](assembled-units-on-bench.jpg) | Two assembled station enclosures on a bench |
