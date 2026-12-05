@@ -125,11 +125,11 @@ and what to plan for](LIMITATIONS.md) and the [numbered
 recommendations](spring_2026_ID/docs/RECOMMENDATIONS.md).
 
 <p>
-  <img src="images/camera-view-day.jpg" alt="A daytime frame from the station camera" height="240">
-  <img src="images/camera-view-night.jpg" alt="A night frame from the station camera, infrared and monochrome" height="240">
+  <img src="images/camera-view-day.jpg" alt="Station output for a clip in good light: surface velocity vectors, the surveyed cross-section, water level and discharge drawn over a camera frame" height="240">
+  <img src="images/camera-view-night.jpg" alt="Station output for a clip in low light: surface velocity vectors, the surveyed cross-section, water level and discharge drawn over a camera frame" height="240">
 </p>
 
-*Day and night frames from the station camera.*
+*Station output for two clips at Sukabumi, 13 July 2026: one in good light and one in low light. Velocity vectors are drawn over the camera frame in both. Neither is an infrared night frame, and the values have not been checked against an independent measurement.*
 
 ---
 
@@ -166,7 +166,7 @@ minutes. We have not timed a part replacement in the field.
 <p>
   <img src="images/enclosure-interior.jpg" alt="Inside a built enclosure: DIN-rail components and wiring" height="300">
   <img src="images/total-station-survey.jpg" alt="Surveying the reach with a total station" height="300">
-  <img src="images/camera-view-control-points.jpg" alt="The station camera view of the channel, with numbered control points marked on the banks and walls" height="300">
+  <img src="images/camera-view-control-points.jpg" alt="The station camera view of the channel with the control points marked as green, yellow and red crosshairs, and the surveyed cross-sections drawn over the scene" height="300">
 </p>
 
 ---
