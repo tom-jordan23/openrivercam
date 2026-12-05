@@ -94,8 +94,10 @@ Societies that use this design, and we have not worked outside Indonesia.
 - The measurements have not been checked against an independent measurement.
 - No decision has yet been based on them.
 - At our site, the software often could not work out the water level from the
-  video on daytime recordings, so those recordings gave no measurement. Night
-  recordings worked better. We suggest a staff gauge or a water-level sensor next
+  video on daytime recordings, so those recordings gave no measurement. The
+  water level was not rejected on night recordings, but the night velocity
+  vectors on the clips we checked scattered in direction, so we do not rely on
+  night discharge ([finding](spring_2026_ID/findings/night_velocimetry.md)). We suggest a staff gauge or a water-level sensor next
   to the camera, so that the water level does not depend on the video alone.
 
 ## Questions to ask before you start

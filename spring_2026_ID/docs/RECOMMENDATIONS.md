@@ -119,8 +119,10 @@ and we would carry them into any new design.
   because water level is computed first: when it fails, the whole measurement is
   discarded, including the surface velocity work that succeeded (see R14). And
   the level feeds the cross-sectional area, so an error in it scales the
-  discharge figure directly. The station currently produces dependable flow
-  numbers only at night. *Cost: sensor, or gauge plus the survey tie.*
+  discharge figure directly. We have no period in which the station produced
+  flow numbers we can rely on: daytime recordings often lose the level, and
+  the night velocity vectors on the clips we checked scattered in direction
+  (see [night velocimetry](../findings/night_velocimetry.md)). *Cost: sensor, or gauge plus the survey tie.*
 
 - **R2 — Plan the survey as skilled work from the start, and budget for it.**
   "Professional" is probably the wrong word — IPB and BHLK both have people
